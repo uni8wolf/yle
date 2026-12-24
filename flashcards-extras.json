@@ -1,0 +1,3437 @@
+{
+ "CD": {
+  "emoji": "💿",
+  "sentence": "The CD spins round and round, singing songs to me.",
+  "cn": "光盘转呀转，给我唱歌听。"
+ },
+ "DVD": {
+  "emoji": "📀",
+  "sentence": "We watched a dragon film on DVD until midnight!",
+  "cn": "我们看DVD里的龙电影，一直看到半夜！"
+ },
+ "Earth": {
+  "emoji": "🌍",
+  "sentence": "The Earth is round, so ants could walk right round it.",
+  "cn": "地球是圆的，蚂蚁理论上能绕它爬一整圈。"
+ },
+ "OK": {
+  "emoji": "👌",
+  "sentence": "Mum tasted my soup and said, 'It's OK... I think!'",
+  "cn": "妈妈尝了我的汤说：\"还行吧……大概！\""
+ },
+ "T-shirt": {
+  "emoji": "👕",
+  "sentence": "My T-shirt has a dinosaur that roars when I wiggle.",
+  "cn": "我的T恤上画了只恐龙，一动它就吼。"
+ },
+ "TV/television": {
+  "emoji": "📺",
+  "sentence": "The TV blinked and a penguin popped out, waving.",
+  "cn": "电视一闪，一只企鹅蹦出来挥手。"
+ },
+ "act": {
+  "emoji": "🎭",
+  "sentence": "I act like a sleepy lion in the school play.",
+  "cn": "我在学校话剧里扮演一只打瞌睡的狮子。"
+ },
+ "actor": {
+  "emoji": "🎭",
+  "sentence": "The actor wore a potato costume and everyone laughed.",
+  "cn": "那位演员穿着土豆装，大家都笑了。"
+ },
+ "add": {
+  "emoji": "➕",
+  "sentence": "Add two cats and one dog, and chaos appears!",
+  "cn": "再加上两只猫和一条狗，家里就热闹翻天啦！"
+ },
+ "afraid": {
+  "emoji": "😨",
+  "sentence": "The mouse was afraid of my enormous fluffy slippers.",
+  "cn": "老鼠被我毛茸茸的大拖鞋吓坏了。"
+ },
+ "airport": {
+  "emoji": "🛫",
+  "sentence": "At the airport, my suitcase tried to fly away first.",
+  "cn": "在机场，我的行李箱抢先想飞走。"
+ },
+ "alien": {
+  "emoji": "👽",
+  "sentence": "A green alien asked me for directions to the moon.",
+  "cn": "一个绿色外星人向我打听去月球的路。"
+ },
+ "alphabet": {
+  "emoji": "🔤",
+  "sentence": "The alphabet raced by, with Z always huffing last.",
+  "cn": "字母们跑过去，Z总是气喘吁吁地落在最后。"
+ },
+ "amazing": {
+  "emoji": "🤩",
+  "sentence": "My amazing sandwich can do ten press-ups. Probably.",
+  "cn": "我的神奇三明治能做十个俯卧撑——大概吧。"
+ },
+ "ambulance": {
+  "emoji": "🚑",
+  "sentence": "The ambulance zoomed past, siren singing a loud song.",
+  "cn": "救护车呼啸而过，警笛唱着震耳朵的歌。"
+ },
+ "angry": {
+  "emoji": "😠",
+  "sentence": "The angry teapot steamed because nobody wanted any tea.",
+  "cn": "生气的茶壶直冒气，因为没人要喝茶。"
+ },
+ "animal": {
+  "emoji": "🐾",
+  "sentence": "Every animal at the zoo waved its tail at me.",
+  "cn": "动物园里每只动物都朝我摇尾巴。"
+ },
+ "apple": {
+  "emoji": "🍎",
+  "sentence": "A wiggly worm moved into my apple rent-free.",
+  "cn": "一条小虫免费住进了我的苹果里。"
+ },
+ "arm": {
+  "emoji": "💪",
+  "sentence": "My arm is so strong it opens jam jars for tigers.",
+  "cn": "我的手臂力气超大，连老虎都找我开果酱瓶。"
+ },
+ "art": {
+  "emoji": "🎨",
+  "sentence": "In art class, I painted a cat with rainbow spots.",
+  "cn": "美术课上我画了只带彩虹斑点的猫。"
+ },
+ "artist": {
+  "emoji": "🧑‍🎨",
+  "sentence": "The artist painted Grandpa with a bright purple beard.",
+  "cn": "画家给爷爷画了把亮紫色的胡子。"
+ },
+ "ask": {
+  "emoji": "❓",
+  "sentence": "I had to ask the owl why he stays up late.",
+  "cn": "我只好问问猫头鹰，为什么总熬夜。"
+ },
+ "asleep": {
+  "emoji": "😴",
+  "sentence": "The cat fell asleep on my homework, snoring loudly.",
+  "cn": "猫趴在我的作业上睡着了，呼噜打得震天响。"
+ },
+ "astronaut": {
+  "emoji": "🧑‍🚀",
+  "sentence": "The astronaut took her goldfish for a spacewalk.",
+  "cn": "宇航员带着金鱼去太空漫步了。"
+ },
+ "autumn": {
+  "emoji": "🍂",
+  "sentence": "In autumn, the leaves dance down like tiny parachutes.",
+  "cn": "秋天里，树叶像小降落伞一样跳着舞飘落。"
+ },
+ "baby": {
+  "emoji": "👶",
+  "sentence": "The baby giggled and hid Dad's car keys in the soup.",
+  "cn": "婴儿咯咯笑着，把爸爸的车钥匙藏进了汤里。"
+ },
+ "backpack": {
+  "emoji": "🎒",
+  "sentence": "My backpack is so full it might need its own ticket.",
+  "cn": "我的背包塞得太满，都快需要单独买票了。"
+ },
+ "badminton": {
+  "emoji": "🏸",
+  "sentence": "We played badminton until the shuttlecock landed in the custard.",
+  "cn": "我们打羽毛球，一直打到球掉进蛋奶冻里。"
+ },
+ "bag": {
+  "emoji": "👜",
+  "sentence": "Grandma's magic bag holds biscuits, plasters, and one small dog.",
+  "cn": "奶奶的神奇包里装着饼干、创可贴，还有一只小狗。"
+ },
+ "ball": {
+  "emoji": "⚽",
+  "sentence": "My ball bounced over the fence and joined the cows.",
+  "cn": "我的球蹦过篱笆，跑去和牛作伴了。"
+ },
+ "balloon": {
+  "emoji": "🎈",
+  "sentence": "My red balloon floated away to visit the clouds.",
+  "cn": "我的红气球飘走了，去云朵家做客了。"
+ },
+ "banana": {
+  "emoji": "🍌",
+  "sentence": "The monkey slipped on his own banana and looked shocked.",
+  "cn": "猴子踩到自己扔的香蕉皮，一脸震惊。"
+ },
+ "bandage": {
+  "emoji": "🩹",
+  "sentence": "Dad put a bandage on the banana's tiny bruise.",
+  "cn": "爸爸给香蕉的小淤青贴了块绷带。"
+ },
+ "bank": {
+  "emoji": "🏦",
+  "sentence": "My piggy bank is the safest bank in town.",
+  "cn": "我的储蓄罐是全城最保险的银行。"
+ },
+ "baseball": {
+  "emoji": "⚾",
+  "sentence": "I hit the baseball so far it reached next Tuesday.",
+  "cn": "我把棒球打得飞到了下个星期二。"
+ },
+ "baseball cap": {
+  "emoji": "🧢",
+  "sentence": "My baseball cap is too big and eats my eyebrows.",
+  "cn": "我的棒球帽太大，把眉毛都盖住了。"
+ },
+ "basketball": {
+  "emoji": "🏀",
+  "sentence": "The basketball bounced off my head and scored anyway.",
+  "cn": "篮球弹到我头上，居然还是进了。"
+ },
+ "bat": {
+  "emoji": "🦇",
+  "sentence": "A tiny bat hangs upside down like a furry acrobat.",
+  "cn": "小蝙蝠倒挂着，像个毛茸茸的杂技演员。"
+ },
+ "bath": {
+  "emoji": "🛁",
+  "sentence": "I shared my bath with a rubber shark named Colin.",
+  "cn": "我和一条叫科林的橡皮鲨一起泡澡。"
+ },
+ "bathroom": {
+  "emoji": "🚽",
+  "sentence": "The bathroom mirror makes funny faces at me every morning.",
+  "cn": "浴室的镜子每天早上都朝我做鬼脸。"
+ },
+ "beach": {
+  "emoji": "🏖️",
+  "sentence": "At the beach, a crab stole my sandwich sideways.",
+  "cn": "在海滩上，一只螃蟹横着走偷走了我的三明治。"
+ },
+ "bean": {
+  "emoji": "🫘",
+  "sentence": "The magic bean grew a ladder all the way to space.",
+  "cn": "魔豆长出一架梯子，一直通到太空。"
+ },
+ "bear": {
+  "emoji": "🐻",
+  "sentence": "A bear tried to borrow my picnic basket yesterday.",
+  "cn": "昨天有只熊想借我的野餐篮。"
+ },
+ "beard": {
+  "emoji": "🧔",
+  "sentence": "Grandpa's beard hides biscuits for later. Very useful.",
+  "cn": "爷爷的胡子里藏着饼干留着以后吃——特别实用。"
+ },
+ "bed": {
+  "emoji": "🛏️",
+  "sentence": "My bed is so comfy that Monday mornings stick to it.",
+  "cn": "我的床太舒服了，星期一早上总粘在上面下不来。"
+ },
+ "bedroom": {
+  "emoji": "🛌",
+  "sentence": "My bedroom is a spaceship before nine o'clock each night.",
+  "cn": "每晚九点前，我的卧室都是一艘宇宙飞船。"
+ },
+ "bee": {
+  "emoji": "🐝",
+  "sentence": "The busy bee bumped into a window and apologised politely.",
+  "cn": "小蜜蜂撞上窗户，还礼貌地道了歉。"
+ },
+ "beetle": {
+  "emoji": "🪲",
+  "sentence": "A shiny beetle wore armour to the garden party.",
+  "cn": "一只亮闪闪的甲虫穿着盔甲去参加花园派对。"
+ },
+ "bicycle": {
+  "emoji": "🚲",
+  "sentence": "My bicycle has a bell that sings louder than me.",
+  "cn": "我的自行车铃铛唱得比我还响。"
+ },
+ "bike": {
+  "emoji": "🚲",
+  "sentence": "Dad's old bike squeaks a tune on every bump.",
+  "cn": "爸爸的旧自行车每过一个坎就吱呀唱一段。"
+ },
+ "bin": {
+  "emoji": "🗑️",
+  "sentence": "The bin gobbled my old socks and asked for more.",
+  "cn": "垃圾桶吞了我的旧袜子，还嫌不够。"
+ },
+ "bird": {
+  "emoji": "🐦",
+  "sentence": "A little bird copied Dad's sneeze perfectly this morning.",
+  "cn": "今天早上一只小鸟把爸爸的喷嚏学得惟妙惟肖。"
+ },
+ "birthday": {
+  "emoji": "🥳",
+  "sentence": "On my birthday, even the dog wore a party hat.",
+  "cn": "我过生日时，连狗都戴上了派对帽。"
+ },
+ "biscuit": {
+  "emoji": "🍪",
+  "sentence": "I dunked my biscuit too long and it swam away.",
+  "cn": "我的饼干蘸得太久，直接游走了。"
+ },
+ "black": {
+  "emoji": "⬛",
+  "sentence": "The black cat wore a spider costume on Halloween.",
+  "cn": "万圣节那天，黑猫穿上了蜘蛛装。"
+ },
+ "blond": {
+  "emoji": "👱",
+  "sentence": "The blond pirate's hair shone brighter than his treasure.",
+  "cn": "金发海盗的头发比他的宝藏还闪亮。"
+ },
+ "blue": {
+  "emoji": "🔵",
+  "sentence": "I painted the sky blue and forgot to colour the sun.",
+  "cn": "我把天涂成了蓝色，却忘了给太阳上色。"
+ },
+ "board game": {
+  "emoji": "🎲",
+  "sentence": "Our board game ended when the dog ate the dice.",
+  "cn": "桌游玩到一半，骰子被狗吃了。"
+ },
+ "boat": {
+  "emoji": "⛵",
+  "sentence": "Our little boat raced a duck and lost politely.",
+  "cn": "我们的小船和鸭子比赛，礼貌地输了。"
+ },
+ "book": {
+  "emoji": "📕",
+  "sentence": "This book is so funny that my sandwich fell out.",
+  "cn": "这本书太好玩，我笑得三明治都掉了。"
+ },
+ "bookshop": {
+  "emoji": "📚",
+  "sentence": "The bookshop cat sits on the best stories every day.",
+  "cn": "书店的猫每天都霸占着最好看的故事书。"
+ },
+ "boots": {
+  "emoji": "👢",
+  "sentence": "My boots went splashing through every puddle in town.",
+  "cn": "我的靴子把镇上每个水坑都踩了个遍。"
+ },
+ "bored": {
+  "emoji": "🥱",
+  "sentence": "The goldfish looked bored watching me do my homework.",
+  "cn": "金鱼看我写作业，一脸无聊。"
+ },
+ "bowl": {
+  "emoji": "🥣",
+  "sentence": "My breakfast bowl is bigger than my brother's head.",
+  "cn": "我的早餐碗比哥哥的脑袋还大。"
+ },
+ "box": {
+  "emoji": "📦",
+  "sentence": "The cat sits in every box, even tiny ones.",
+  "cn": "猫什么盒子都坐，多小都不嫌。"
+ },
+ "boy": {
+  "emoji": "👦",
+  "sentence": "The boy trained his snails to race around the garden.",
+  "cn": "那个男孩训练蜗牛绕着花园赛跑。"
+ },
+ "bracelet": {
+  "emoji": "📿",
+  "sentence": "My bracelet jingles like tiny bells when I clap.",
+  "cn": "我一拍手，手链就像小铃铛一样叮当响。"
+ },
+ "bread": {
+  "emoji": "🍞",
+  "sentence": "The bread smelled so good that even birds queued up.",
+  "cn": "面包香得连小鸟都排队等着。"
+ },
+ "breakfast": {
+  "emoji": "🥞",
+  "sentence": "Dad's breakfast pancakes are so big they need two plates.",
+  "cn": "爸爸做的早餐煎饼大得需要两个盘子装。"
+ },
+ "bridge": {
+  "emoji": "🌉",
+  "sentence": "A troll supposedly lives under the bridge, but it's just frogs.",
+  "cn": "据说桥下住着怪物，其实只是一群青蛙。"
+ },
+ "brown": {
+  "emoji": "🟤",
+  "sentence": "The brown bear ordered toast with extra honey.",
+  "cn": "棕熊点了一份多加蜂蜜的吐司。"
+ },
+ "brush": {
+  "emoji": "🖌️",
+  "sentence": "I painted with my brush until even my nose went green.",
+  "cn": "我拿画笔涂啊涂，最后连鼻子都变绿了。"
+ },
+ "build": {
+  "emoji": "🏗️",
+  "sentence": "We built a den so tall it scared the clouds.",
+  "cn": "我们搭的堡垒高得把云都吓着了。"
+ },
+ "building": {
+  "emoji": "🏢",
+  "sentence": "Our building has a lift that giggles on the way up.",
+  "cn": "我们楼里的电梯上升时会咯咯笑。"
+ },
+ "burger": {
+  "emoji": "🍔",
+  "sentence": "My burger was taller than my little sister's head.",
+  "cn": "我的汉堡比妹妹的脑袋还高。"
+ },
+ "burn": {
+  "emoji": "🔥",
+  "sentence": "Dad burnt the toast again and the smoke alarm sang.",
+  "cn": "爸爸又把吐司烤糊了，烟雾报警器都唱起歌来。"
+ },
+ "bus": {
+  "emoji": "🚌",
+  "sentence": "Our school bus honks hello at the horses every morning.",
+  "cn": "我们校车每天早上都朝马儿按喇叭问好。"
+ },
+ "bus stop": {
+  "emoji": "🚏",
+  "sentence": "We danced at the bus stop to keep our toes warm.",
+  "cn": "我们在公交站跳舞，好让脚趾暖和点。"
+ },
+ "butter": {
+  "emoji": "🧈",
+  "sentence": "The butter melted so fast it slid off my toast.",
+  "cn": "黄油化得太快，直接从吐司上溜走了。"
+ },
+ "butterfly": {
+  "emoji": "🦋",
+  "sentence": "A butterfly landed on my nose and tickled it.",
+  "cn": "一只蝴蝶落在我鼻子上，痒得不行。"
+ },
+ "buy": {
+  "emoji": "🛒",
+  "sentence": "I helped Mum buy vegetables and sneaked in jelly.",
+  "cn": "我陪妈妈买菜，偷偷塞了果冻进去。"
+ },
+ "bye": {
+  "emoji": "👋",
+  "sentence": "The parrot waved goodbye and shouted 'Bye!' all afternoon.",
+  "cn": "鹦鹉挥着翅膀，一下午都在喊\"拜拜！\""
+ },
+ "café": {
+  "emoji": "☕",
+  "sentence": "The café gave my teddy bear a tiny biscuit.",
+  "cn": "咖啡馆还给我的泰迪熊上了块小饼干。"
+ },
+ "cake": {
+  "emoji": "🎂",
+  "sentence": "My birthday cake disappeared before the candles were even lit.",
+  "cn": "蜡烛还没点，我的生日蛋糕就消失了。"
+ },
+ "calendar": {
+  "emoji": "📅",
+  "sentence": "My calendar has a sticker on every single boring day.",
+  "cn": "我的日历上每个无聊的日子都贴了张贴纸。"
+ },
+ "call": {
+  "emoji": "📞",
+  "sentence": "Grandad called to say the chickens learned to whistle.",
+  "cn": "爷爷打电话来说，家里的鸡学会吹口哨了。"
+ },
+ "camel": {
+  "emoji": "🐫",
+  "sentence": "The camel carried our luggage and complained about the sand.",
+  "cn": "骆驼驮着我们的行李，还抱怨沙子太多。"
+ },
+ "camera": {
+  "emoji": "📷",
+  "sentence": "My camera caught the dog wearing Dad's glasses.",
+  "cn": "相机拍到了狗戴着爸爸眼镜的样子。"
+ },
+ "camp": {
+  "emoji": "⛺",
+  "sentence": "We camped in the garden and heard a hedgehog snoring.",
+  "cn": "我们在花园里露营，听见刺猬在打呼噜。"
+ },
+ "candy": {
+  "emoji": "🍬",
+  "sentence": "The candy jar winked at me. Honest!",
+  "cn": "糖果罐朝我眨了眨眼——真的！"
+ },
+ "car": {
+  "emoji": "🚗",
+  "sentence": "Our car sings silly songs whenever we bump down the lane.",
+  "cn": "我们的车一路颠簸，一路唱傻乎乎的歌。"
+ },
+ "car park": {
+  "emoji": "🅿️",
+  "sentence": "In the car park, our car forgot where it was hiding.",
+  "cn": "在停车场，我们的车忘了自己藏在哪儿。"
+ },
+ "carrot": {
+  "emoji": "🥕",
+  "sentence": "The carrot grew so long it needed its own postcode.",
+  "cn": "那根胡萝卜长得太长，都需要自己的邮编了。"
+ },
+ "castle": {
+  "emoji": "🏰",
+  "sentence": "The castle has a hundred rooms and one grumpy ghost.",
+  "cn": "那座城堡有一百个房间和一个臭脾气的幽灵。"
+ },
+ "cat": {
+  "emoji": "🐱",
+  "sentence": "My cat knocked over my milk and looked completely innocent.",
+  "cn": "我的猫打翻了牛奶，还一脸无辜。"
+ },
+ "cereal": {
+  "emoji": "🥣",
+  "sentence": "The milk turned my cereal into a swimming pool for crunchy boats.",
+  "cn": "牛奶把我的麦片变成了脆脆小船的游泳池。"
+ },
+ "chair": {
+  "emoji": "🪑",
+  "sentence": "My chair squeaks every time I sit down, like a shy mouse.",
+  "cn": "我每次坐下椅子都吱吱叫，像只害羞的小老鼠。"
+ },
+ "chat": {
+  "emoji": "💬",
+  "sentence": "Two parrots chat on the fence about who stole the biscuits.",
+  "cn": "两只鹦鹉在篱笆上聊天，讨论是谁偷吃了饼干。"
+ },
+ "cheese": {
+  "emoji": "🧀",
+  "sentence": "The mouse stole a huge piece of cheese bigger than itself!",
+  "cn": "老鼠偷了一块比自己还大的奶酪！"
+ },
+ "chess": {
+  "emoji": "♟️",
+  "sentence": "Grandpa plays chess so slowly that his tea goes cold first.",
+  "cn": "爷爷下棋太慢，茶都先凉了。"
+ },
+ "chicken": {
+  "emoji": "🐔",
+  "sentence": "Our chicken thinks she is a footballer and kicks the ball everywhere.",
+  "cn": "我们家的鸡自以为是足球运动员，把球踢得到处都是。"
+ },
+ "child": {
+  "emoji": "🧒",
+  "sentence": "One clever child taught the dog to do his homework.",
+  "cn": "一个聪明的孩子教会了狗替他写作业。"
+ },
+ "chips": {
+  "emoji": "🍟",
+  "sentence": "The seagull stole my chips and flew off like a superhero.",
+  "cn": "海鸥抢走我的薯条，像超级英雄一样飞走了。"
+ },
+ "chocolate": {
+  "emoji": "🍫",
+  "sentence": "I hid chocolate in my sock, and now my toes smell yummy.",
+  "cn": "我把巧克力藏在袜子里，现在脚趾头都是香香的。"
+ },
+ "chopsticks": {
+  "emoji": "🥢",
+  "sentence": "Dad tried eating soup with chopsticks and got very, very wet.",
+  "cn": "爸爸用筷子喝汤，弄得浑身湿透。"
+ },
+ "cinema": {
+  "emoji": "🎦",
+  "sentence": "At the cinema, the popcorn disappeared before the film even started.",
+  "cn": "电影院的爆米花在电影开始前就被吃光了。"
+ },
+ "circle": {
+  "emoji": "⭕",
+  "sentence": "The cat chased its tail and drew a perfect circle.",
+  "cn": "猫追着自己的尾巴转，画出一个完美的圆圈。"
+ },
+ "circus": {
+  "emoji": "🎪",
+  "sentence": "At the circus, an elephant juggled three clowns instead of balls!",
+  "cn": "马戏团里大象抛接的是三个小丑，而不是球！"
+ },
+ "city": {
+  "emoji": "🏙️",
+  "sentence": "In the big city, even the pigeons walk fast like businessmen.",
+  "cn": "在大城市里，连鸽子都走得像上班族一样快。"
+ },
+ "clap": {
+  "emoji": "👏",
+  "sentence": "Seals clap their flippers when the fish arrive for dinner.",
+  "cn": "鱼来了开饭，海豹就拍鳍鼓掌。"
+ },
+ "classroom": {
+  "emoji": "🏫",
+  "sentence": "The classroom hamster listens better than half of the children.",
+  "cn": "教室里的仓鼠比一半的孩子听课都认真。"
+ },
+ "clean": {
+  "emoji": "🧼",
+  "sentence": "The puppy had a bath and is now cleaner than my brother.",
+  "cn": "小狗洗完澡，现在比我弟弟还干净。"
+ },
+ "climb": {
+  "emoji": "🧗",
+  "sentence": "The goat climbed so high it waved at an aeroplane.",
+  "cn": "山羊爬得太高，都跟飞机招手了。"
+ },
+ "clock": {
+  "emoji": "🕰️",
+  "sentence": "Our clock is so loud that the mice cover their ears.",
+  "cn": "我们家的钟太吵，老鼠都捂住了耳朵。"
+ },
+ "clothes": {
+  "emoji": "👕",
+  "sentence": "My dog wears tiny clothes and thinks he is a film star.",
+  "cn": "我家狗穿着小衣服，觉得自己是大明星。"
+ },
+ "cloud": {
+  "emoji": "☁️",
+  "sentence": "That fluffy cloud looks exactly like a giant sheep wearing a hat.",
+  "cn": "那朵蓬松的云像一只戴帽子的大绵羊。"
+ },
+ "cloudy": {
+  "emoji": "☁️",
+  "sentence": "It is so cloudy today the sun is playing hide and seek.",
+  "cn": "今天云好多，太阳在玩捉迷藏。"
+ },
+ "clown": {
+  "emoji": "🤡",
+  "sentence": "The clown's car was tiny, but twelve clowns climbed out of it!",
+  "cn": "小丑的车特别小，却钻出来十二个小丑！"
+ },
+ "coat": {
+  "emoji": "🧥",
+  "sentence": "My coat has so many pockets I lost my sandwich in one.",
+  "cn": "我的外套口袋太多，三明治都掉在里面找不到了。"
+ },
+ "coconut": {
+  "emoji": "🥥",
+  "sentence": "The coconut fell on Dad's head and he shouted in two languages.",
+  "cn": "椰子砸到爸爸头上，他用了两种语言大喊。"
+ },
+ "coffee": {
+  "emoji": "☕",
+  "sentence": "Dad says his coffee is so strong it does exercise.",
+  "cn": "爸爸说他的咖啡劲儿大得都能做运动了。"
+ },
+ "cold": {
+  "emoji": "❄️",
+  "sentence": "This morning was so cold my toothpaste shivered.",
+  "cn": "今天早上冷得牙膏都发抖了。"
+ },
+ "colour": {
+  "emoji": "🎨",
+  "sentence": "My sister coloured our cat blue, and the cat looked surprised.",
+  "cn": "我妹妹把猫涂成了蓝色，猫看起来吓了一跳。"
+ },
+ "competition": {
+  "emoji": "🏆",
+  "sentence": "The snail entered the running competition and finished three days later.",
+  "cn": "蜗牛报名跑步比赛，三天后才到达终点。"
+ },
+ "computer": {
+  "emoji": "💻",
+  "sentence": "My computer is so slow that snails overtake it when it loads.",
+  "cn": "我的电脑慢得连蜗牛都能超车。"
+ },
+ "cook": {
+  "emoji": "👩‍🍳",
+  "sentence": "Our cook makes pancakes so tall they need their own postcode.",
+  "cn": "我们的厨师做的煎饼高得都有自己的邮编了。"
+ },
+ "cookie": {
+  "emoji": "🍪",
+  "sentence": "I dunked my cookie in milk so long it swam away.",
+  "cn": "我把饼干在牛奶里泡太久，它都游走了。"
+ },
+ "cool": {
+  "emoji": "😎",
+  "sentence": "Penguins wear tuxedos every day because they think they look cool.",
+  "cn": "企鹅天天穿礼服，因为觉得自己酷毙了。"
+ },
+ "correct": {
+  "emoji": "✅",
+  "sentence": "The robot said my answer was correct and danced with joy.",
+  "cn": "机器人说我的答案全对，高兴得跳起舞来。"
+ },
+ "cough": {
+  "emoji": "😷",
+  "sentence": "Grandad's cough is so loud that it scares the neighbour's cat.",
+  "cn": "爷爷咳嗽声太响，把邻居家的猫都吓跑了。"
+ },
+ "count": {
+  "emoji": "🔢",
+  "sentence": "The shepherd counts his sheep every night, then falls asleep by mistake.",
+  "cn": "牧羊人每晚数羊，结果自己先睡着了。"
+ },
+ "cow": {
+  "emoji": "🐄",
+  "sentence": "The cow jumped over the moon and landed in the pudding.",
+  "cn": "奶牛跳过了月亮，一头栽进布丁里。"
+ },
+ "crayon": {
+  "emoji": "🖍️",
+  "sentence": "My baby brother ate a crayon and now draws with his tongue.",
+  "cn": "弟弟把蜡笔吃了，现在改用舌头画画。"
+ },
+ "crocodile": {
+  "emoji": "🐊",
+  "sentence": "The crocodile brushed his sharp teeth and smiled at the scared dentist.",
+  "cn": "鳄鱼刷完尖牙齿，对吓坏的牙医微微一笑。"
+ },
+ "cross": {
+  "emoji": "✖️",
+  "sentence": "Draw a cross here, then hop over it like a kangaroo.",
+  "cn": "在这里画个十字，然后像袋鼠一样跳过去。"
+ },
+ "crown": {
+  "emoji": "👑",
+  "sentence": "The king's crown is so heavy he does exercises wearing it.",
+  "cn": "国王的王冠太重，他戴着它做运动。"
+ },
+ "cry": {
+  "emoji": "😢",
+  "sentence": "The onion made the chef cry, so the soup got extra salty.",
+  "cn": "洋葱把厨师弄哭了，汤都变得更咸了。"
+ },
+ "cup": {
+  "emoji": "🥤",
+  "sentence": "Dad's favourite cup says 'World's Best Dad', but Mum bought it herself.",
+  "cn": "爸爸最喜欢的杯子写着“世界最佳爸爸”，其实是妈妈自己买的。"
+ },
+ "cut": {
+  "emoji": "✂️",
+  "sentence": "Grandma cut the cake into twelve pieces, then ate one quickly.",
+  "cn": "奶奶把蛋糕切成十二块，然后飞快偷吃了一块。"
+ },
+ "cycle": {
+  "emoji": "🚴",
+  "sentence": "I cycled so fast that my helmet asked me to slow down.",
+  "cn": "我骑得太快，头盔都求我慢一点。"
+ },
+ "dad": {
+  "emoji": "👨",
+  "sentence": "Dad's jokes are so bad that even the fridge groans at them.",
+  "cn": "爸爸的笑话冷到连冰箱都叹气。"
+ },
+ "dance": {
+  "emoji": "💃",
+  "sentence": "The bear danced in the kitchen because it smelled honey pancakes.",
+  "cn": "熊闻到蜂蜜煎饼的香味，在厨房里跳起舞来。"
+ },
+ "dangerous": {
+  "emoji": "⚠️",
+  "sentence": "The sign said dangerous, but the squirrel crossed the bridge anyway.",
+  "cn": "牌子上写着“危险”，松鼠照样大摇大摆过了桥。"
+ },
+ "dark": {
+  "emoji": "🌑",
+  "sentence": "The wardrobe is so dark even the monsters ask for a torch.",
+  "cn": "衣柜里黑得连怪物都要借手电筒。"
+ },
+ "date": {
+  "emoji": "📅",
+  "sentence": "My cat circled the date on the calendar: her birthday, obviously.",
+  "cn": "猫在日历上圈了一个日子：当然是她的生日。"
+ },
+ "daughter": {
+  "emoji": "👧",
+  "sentence": "The giant's daughter is only six but already taller than the door.",
+  "cn": "巨人的女儿才六岁，已经比门还高了。"
+ },
+ "delicious": {
+  "emoji": "😋",
+  "sentence": "Mum's pancakes smell so delicious that the postman stays for breakfast.",
+  "cn": "妈妈的煎饼太香，邮递员都留下来吃早饭了。"
+ },
+ "dentist": {
+  "emoji": "🦷",
+  "sentence": "The hippo visits the dentist twice a day and still eats sweets.",
+  "cn": "河马一天看两次牙医，还是照吃糖果。"
+ },
+ "desert": {
+  "emoji": "🏜️",
+  "sentence": "The camel did not need a suitcase for his trip across the desert.",
+  "cn": "骆驼穿越沙漠根本不用带行李箱。"
+ },
+ "diary": {
+  "emoji": "📓",
+  "sentence": "I write a diary about my cat; he writes one about me.",
+  "cn": "我写日记记猫，猫也写日记记我。"
+ },
+ "dictionary": {
+  "emoji": "📖",
+  "sentence": "The dictionary weighs more than my dog but knows far more words.",
+  "cn": "词典比我的狗还重，认识的词也多得多。"
+ },
+ "dinner": {
+  "emoji": "🍽️",
+  "sentence": "At dinner the dog sits by my chair and does puppy eyes.",
+  "cn": "吃晚饭时狗蹲在我椅子边，使出小狗可怜眼神。"
+ },
+ "dinosaur": {
+  "emoji": "🦕",
+  "sentence": "My toy dinosaur's roar is so big it sets off car alarms.",
+  "cn": "我的玩具恐龙吼声太大，汽车警报都被吵响了。"
+ },
+ "doctor": {
+  "emoji": "👨‍⚕️",
+  "sentence": "The doctor gave my teddy bear medicine and charged one biscuit.",
+  "cn": "医生给泰迪熊开了药，只收了一块饼干。"
+ },
+ "dog": {
+  "emoji": "🐶",
+  "sentence": "My dog hides my socks, then helps me look for them.",
+  "cn": "我家狗把袜子藏起来，再假装帮我一起找。"
+ },
+ "doll": {
+  "emoji": "🪆",
+  "sentence": "My sister's doll sleeps more than the whole family together.",
+  "cn": "妹妹的娃娃比全家加起来还能睡。"
+ },
+ "dolphin": {
+  "emoji": "🐬",
+  "sentence": "A dolphin jumped over our boat and waved with its tail.",
+  "cn": "一只海豚跃过我们的小船，还用尾巴打招呼。"
+ },
+ "donkey": {
+  "emoji": "🐎",
+  "sentence": "The donkey stopped in the road and demanded a snack first.",
+  "cn": "驴子停在路中间，说要先吃点心才走。"
+ },
+ "door": {
+  "emoji": "🚪",
+  "sentence": "Our front door squeaks a hello every time Grandma arrives.",
+  "cn": "奶奶一来，我们家的前门就吱呀一声打招呼。"
+ },
+ "down": {
+  "emoji": "⬇️",
+  "sentence": "The snail went down the hill for a week and loved it.",
+  "cn": "蜗牛下坡下了一个星期，还乐在其中。"
+ },
+ "draw": {
+  "emoji": "✏️",
+  "sentence": "I can draw a cat that looks mostly like a potato.",
+  "cn": "我画的猫，怎么看都更像一个土豆。"
+ },
+ "dream": {
+  "emoji": "💭",
+  "sentence": "My dog dreams of sausages and runs fast in his sleep.",
+  "cn": "我的狗梦见香肠，睡觉时跑得飞快。"
+ },
+ "dress": {
+  "emoji": "👗",
+  "sentence": "The penguin wore a sparkly dress to the penguin fashion show.",
+  "cn": "企鹅穿着亮片连衣裙参加企鹅时装秀。"
+ },
+ "drink": {
+  "emoji": "🧃",
+  "sentence": "The thirsty giant drank the whole lake and asked for more.",
+  "cn": "口渴的巨人喝光了整个湖，还问有没有更多。"
+ },
+ "drive": {
+  "emoji": "🚗",
+  "sentence": "Dad drives so slowly that snails overtake our car on hills.",
+  "cn": "爸爸开车太慢，蜗牛都能在上坡时超车。"
+ },
+ "drum": {
+  "emoji": "🥁",
+  "sentence": "My brother plays the drum all day, even the goldfish complains.",
+  "cn": "哥哥整天打鼓，连金鱼都提意见了。"
+ },
+ "eagle": {
+  "emoji": "🦅",
+  "sentence": "An eagle stole Grandad's hat and now wears it as a nest.",
+  "cn": "老鹰叼走了爷爷的帽子，现在把它当鸟窝。"
+ },
+ "ear": {
+  "emoji": "👂",
+  "sentence": "The elephant flaps each huge ear and cools down like a fan.",
+  "cn": "大象扇动大耳朵，像扇子一样乘凉。"
+ },
+ "eat": {
+  "emoji": "🍴",
+  "sentence": "The hippo can eat a whole watermelon in one enormous bite.",
+  "cn": "河马一口就能吃掉一整个大西瓜。"
+ },
+ "egg": {
+  "emoji": "🥚",
+  "sentence": "The egg rolled off the table and bounced, but nothing broke — magic!",
+  "cn": "鸡蛋滚下桌子还弹了一下，居然没破——太神奇了！"
+ },
+ "elephant": {
+  "emoji": "🐘",
+  "sentence": "The elephant tried to hide behind a lamp post and failed badly.",
+  "cn": "大象想躲在灯柱后面，结果彻底失败。"
+ },
+ "elevator": {
+  "emoji": "🛗",
+  "sentence": "Our elevator plays music so badly that everyone takes the stairs.",
+  "cn": "我们电梯的音乐太难听，大家都改走楼梯。"
+ },
+ "email": {
+  "emoji": "📧",
+  "sentence": "Grandma emailed me forty cat pictures before breakfast this morning.",
+  "cn": "奶奶早饭前就给我发了四十张猫咪照片。"
+ },
+ "end": {
+  "emoji": "🔚",
+  "sentence": "The film was so long that the end arrived after my birthday.",
+  "cn": "这部电影太长，结尾在我生日之后才来。"
+ },
+ "envelope": {
+  "emoji": "✉️",
+  "sentence": "The envelope was so stuffed it squeaked when I opened it.",
+  "cn": "信封塞得太满，拆开的时候还吱吱叫。"
+ },
+ "environment": {
+  "emoji": "🌍",
+  "sentence": "Planting trees helps the environment, and the birds move in for free.",
+  "cn": "种树保护环境，鸟儿们还免费搬了进来。"
+ },
+ "evening": {
+  "emoji": "🌇",
+  "sentence": "Every evening the sun waves goodbye and lets the moon take over.",
+  "cn": "每天傍晚太阳挥手告别，让月亮来接班。"
+ },
+ "excited": {
+  "emoji": "🤩",
+  "sentence": "The puppy was so excited that its tail flew like a helicopter.",
+  "cn": "小狗兴奋得尾巴像直升机一样转个不停。"
+ },
+ "excellent": {
+  "emoji": "💯",
+  "sentence": "The magic trick got an excellent review from a very tough hamster.",
+  "cn": "魔术表演得到了一位非常挑剔的仓鼠的“超棒”好评。"
+ },
+ "eye": {
+  "emoji": "👁️",
+  "sentence": "The owl winks one big eye and asks who is still awake.",
+  "cn": "猫头鹰眨着大眼睛问：还有谁没睡？"
+ },
+ "face": {
+  "emoji": "😀",
+  "sentence": "Grandpa can pull a face so silly that statues would laugh.",
+  "cn": "爷爷能做鬼脸做到连雕像都想笑。"
+ },
+ "factory": {
+  "emoji": "🏭",
+  "sentence": "The chocolate factory smells so sweet that bees apply for jobs.",
+  "cn": "巧克力工厂香得连蜜蜂都来求职了。"
+ },
+ "fair": {
+  "emoji": "⚖️",
+  "sentence": "Sharing twelve sweets between two people is only fair, said my sister.",
+  "cn": "妹妹说，十二颗糖两个人分，这才公平。"
+ },
+ "family": {
+  "emoji": "👨‍👩‍👧‍👦",
+  "sentence": "Our family photo took ages because the dog kept blinking.",
+  "cn": "全家福拍了半天，因为狗一直在眨眼。"
+ },
+ "famous": {
+  "emoji": "🌟",
+  "sentence": "Our cat is famous in town for napping on police cars.",
+  "cn": "我家猫因为在警车上打盹而全城闻名。"
+ },
+ "fantastic": {
+  "emoji": "🎉",
+  "sentence": "The fireworks were so fantastic that even the moon clapped.",
+  "cn": "烟花太精彩，连月亮都拍手叫好。"
+ },
+ "farm": {
+  "emoji": "🚜",
+  "sentence": "On grandad's farm, the hens line up for breakfast before the cows.",
+  "cn": "爷爷的农场上，母鸡比奶牛先排队吃早饭。"
+ },
+ "farmer": {
+  "emoji": "👨‍🌾",
+  "sentence": "The farmer sings to his pigs, and they sing back, very badly.",
+  "cn": "农夫给猪唱歌，猪也回唱，唱得特别难听。"
+ },
+ "fast": {
+  "emoji": "💨",
+  "sentence": "The cheetah is so fast that it wins races before they start.",
+  "cn": "猎豹快得不比赛就先赢了。"
+ },
+ "father": {
+  "emoji": "👨",
+  "sentence": "My father burns the toast every morning, and we eat it bravely.",
+  "cn": "爸爸每天烤糊吐司，我们勇敢地吃下去。"
+ },
+ "favourite": {
+  "emoji": "❤️",
+  "sentence": "My favourite snack is biscuits, but the dog disagrees strongly.",
+  "cn": "我最喜欢的零食是饼干，可惜狗强烈反对。"
+ },
+ "festival": {
+  "emoji": "🎊",
+  "sentence": "At the festival, even the grumpy neighbours wore silly hats and danced.",
+  "cn": "节日一到，连爱皱眉头的邻居都戴上傻帽子跳舞。"
+ },
+ "field": {
+  "emoji": "🌾",
+  "sentence": "In the field, the sheep played football, and the daisies watched.",
+  "cn": "田野里绵羊踢足球，雏菊在旁边当观众。"
+ },
+ "file": {
+  "emoji": "📁",
+  "sentence": "Dad keeps a secret file of every biscuit he has hidden.",
+  "cn": "爸爸有一个秘密文件夹，记着他藏起来的每块饼干。"
+ },
+ "film": {
+  "emoji": "🎬",
+  "sentence": "We watched a film about a cat who becomes a pirate.",
+  "cn": "我们看了一部猫咪当海盗的电影。"
+ },
+ "find": {
+  "emoji": "🔍",
+  "sentence": "The detective could not find his glasses, which were on his head.",
+  "cn": "侦探找不到自己的眼镜，其实就架在头上。"
+ },
+ "fine": {
+  "emoji": "👍",
+  "sentence": "'Fine,' said the cat, sitting inside the empty biscuit tin.",
+  "cn": "“没事儿。”猫说着，坐进了空饼干盒里。"
+ },
+ "finger": {
+  "emoji": "☝️",
+  "sentence": "Grandad lifts one finger and the whole family finds their shoes.",
+  "cn": "爷爷举起一根手指，全家就乖乖找鞋出门。"
+ },
+ "finish": {
+  "emoji": "🏁",
+  "sentence": "The tortoise crossed the finish line and had time for a nap.",
+  "cn": "乌龟冲过终点，还有时间打了个盹。"
+ },
+ "fire": {
+  "emoji": "🔥",
+  "sentence": "The dragon sneezed and made a fire on top of the water.",
+  "cn": "巨龙打了个喷嚏，在水面上点起一把火。"
+ },
+ "fire engine": {
+  "emoji": "🚒",
+  "sentence": "A fire engine came for the cat, and the cat looked embarrassed.",
+  "cn": "消防车来救猫，猫一脸不好意思。"
+ },
+ "fire fighter": {
+  "emoji": "🧑‍🚒",
+  "sentence": "The fire fighter rescued our cat, who then ignored him completely.",
+  "cn": "消防员救出我家猫，猫却完全不理他。"
+ },
+ "first": {
+  "emoji": "🥇",
+  "sentence": "The tortoise finished first because the hare stopped for a snack.",
+  "cn": "乌龟拿了第一，因为兔子半路吃点心去了。"
+ },
+ "fish": {
+  "emoji": "🐟",
+  "sentence": "The fish blew bubbles at the cat and swam off laughing.",
+  "cn": "鱼朝猫吐了一串泡泡，笑着游走了。"
+ },
+ "fishing": {
+  "emoji": "🎣",
+  "sentence": "Grandad went fishing for an hour and caught one old boot.",
+  "cn": "爷爷钓了一小时鱼，只钓上来一只旧靴子。"
+ },
+ "fix": {
+  "emoji": "🔧",
+  "sentence": "Dad fixed the door, and now it only squeaks on Tuesdays.",
+  "cn": "爸爸修好了门，现在只有周二才吱吱叫。"
+ },
+ "flag": {
+  "emoji": "🚩",
+  "sentence": "The pirate's flag showed a skull wearing a very silly hat.",
+  "cn": "海盗旗上的骷髅戴着一顶傻乎乎的帽子。"
+ },
+ "flashlight": {
+  "emoji": "🔦",
+  "sentence": "My flashlight is so bright that the moon asked to borrow it.",
+  "cn": "我的手电筒太亮，月亮都想来借。"
+ },
+ "flower": {
+  "emoji": "🌸",
+  "sentence": "The bee visited every flower twice, still forgetting which one it liked.",
+  "cn": "蜜蜂把每朵花都光顾了两遍，还是忘了喜欢哪朵。"
+ },
+ "fly": {
+  "emoji": "✈️",
+  "sentence": "Pigs cannot fly yet, but this one keeps practising on the trampoline.",
+  "cn": "猪还不会飞，不过它一直在蹦床上苦练。"
+ },
+ "fog": {
+  "emoji": "🌫️",
+  "sentence": "The fog was so thick that the seagulls walked to work.",
+  "cn": "今早雾大得连海鸥都步行去上班。"
+ },
+ "foggy": {
+  "emoji": "🌫️",
+  "sentence": "The foggy street vanished, and even the cats looked lost!",
+  "cn": "大雾弥漫的街道看不见了，连猫咪们都迷了路！"
+ },
+ "food": {
+  "emoji": "🍽️",
+  "sentence": "Our puppy believes socks belong to the food group!",
+  "cn": "我们家的小狗坚信袜子也算一类食物！"
+ },
+ "football": {
+  "emoji": "⚽",
+  "sentence": "Grandpa plays football in his slippers and still scores!",
+  "cn": "爷爷穿着拖鞋踢足球，居然还能进球！"
+ },
+ "forest": {
+  "emoji": "🌲",
+  "sentence": "A squirrel in the forest stole my sandwich and apologised.",
+  "cn": "森林里一只松鼠偷了我的三明治，还道了歉。"
+ },
+ "fork": {
+  "emoji": "🍴",
+  "sentence": "The pirate used a golden fork to eat his beans.",
+  "cn": "海盗用一把金叉子吃他的豆子。"
+ },
+ "friend": {
+  "emoji": "👬",
+  "sentence": "My best friend and I share one enormous ice cream.",
+  "cn": "我和好朋友分吃一支超大的冰淇淋。"
+ },
+ "fries": {
+  "emoji": "🍟",
+  "sentence": "The seagull pinched my fries and flew off laughing.",
+  "cn": "海鸥抢走我的薯条，笑着飞走了。"
+ },
+ "frightened": {
+  "emoji": "😨",
+  "sentence": "The frightened kitten hid inside my wellington boot.",
+  "cn": "吓坏了的小猫躲进了我的雨靴里。"
+ },
+ "frightening": {
+  "emoji": "😱",
+  "sentence": "A frightening shadow turned out to be the cat's tail.",
+  "cn": "那个吓人的影子原来是猫咪自己的尾巴。"
+ },
+ "frog": {
+  "emoji": "🐸",
+  "sentence": "My frog wears a tiny crown and rules the pond.",
+  "cn": "我的青蛙戴着小皇冠，统治着整个池塘。"
+ },
+ "fruit": {
+  "emoji": "🍎",
+  "sentence": "The monkey packed ten kinds of fruit for school lunch.",
+  "cn": "猴子给午餐打包了十种水果。"
+ },
+ "funfair": {
+  "emoji": "🎡",
+  "sentence": "Dad screamed loudest on the funfair roller coaster. How embarrassing!",
+  "cn": "在游乐场的过山车上，爸爸叫得最大声，太丢脸啦！"
+ },
+ "funny": {
+  "emoji": "🤣",
+  "sentence": "My puppy makes funny faces whenever it sees its reflection.",
+  "cn": "我家小狗一看到镜子里的自己就做鬼脸。"
+ },
+ "game": {
+  "emoji": "🎮",
+  "sentence": "Grandma won every game, then did a victory dance.",
+  "cn": "奶奶赢了每一局游戏，还跳起了胜利之舞。"
+ },
+ "geography": {
+  "emoji": "🌍",
+  "sentence": "In geography we learned that penguins never visit the desert.",
+  "cn": "地理课上我们学到，企鹅从来不去沙漠。"
+ },
+ "get dressed": {
+  "emoji": "👕",
+  "sentence": "I get dressed in the dark and wear odd socks.",
+  "cn": "我摸黑穿衣服，结果穿了两只不一样的袜子。"
+ },
+ "get up": {
+  "emoji": "⏰",
+  "sentence": "My cat jumps on my bed until I get up.",
+  "cn": "猫咪一直往我床上跳，直到我起床为止。"
+ },
+ "giraffe": {
+  "emoji": "🦒",
+  "sentence": "A giraffe needed six scarves to keep its neck warm.",
+  "cn": "长颈鹿需要六条围巾才能把脖子裹暖和。"
+ },
+ "girl": {
+  "emoji": "👧",
+  "sentence": "The girl taught her parrot to sing in the shower.",
+  "cn": "那个女孩教会鹦鹉在洗澡的时候唱歌。"
+ },
+ "give": {
+  "emoji": "🎁",
+  "sentence": "Fairies give you wishes, but seagulls only give you trouble.",
+  "cn": "仙女会送你愿望，海鸥却只会给你添麻烦。"
+ },
+ "glass": {
+  "emoji": "🥛",
+  "sentence": "I balanced a tower of biscuits beside my glass of milk.",
+  "cn": "我在牛奶杯旁边搭起了一座饼干塔。"
+ },
+ "glasses": {
+  "emoji": "👓",
+  "sentence": "Our hamster wears tiny glasses to read the newspaper.",
+  "cn": "我们家仓鼠戴着小眼镜看报纸。"
+ },
+ "glove": {
+  "emoji": "🧤",
+  "sentence": "I lost one glove, so my hand wore a sock.",
+  "cn": "我丢了一只手套，只好给手穿上袜子。"
+ },
+ "go": {
+  "emoji": "🚶",
+  "sentence": "Penguins go everywhere by sliding on their tummies.",
+  "cn": "企鹅去哪儿都用肚皮滑着走。"
+ },
+ "go shopping": {
+  "emoji": "🛍️",
+  "sentence": "Dad went shopping for one apple and bought a canoe.",
+  "cn": "爸爸去购物，本想买一个苹果，结果买了一艘独木舟。"
+ },
+ "go to bed": {
+  "emoji": "🛏️",
+  "sentence": "The moon says go to bed, but my book says no.",
+  "cn": "月亮催我上床睡觉，我的故事书却说不。"
+ },
+ "go to sleep": {
+  "emoji": "😴",
+  "sentence": "I go to sleep counting sheep, then the sheep count me.",
+  "cn": "我数着羊入睡，结果羊反过来数我。"
+ },
+ "goal": {
+  "emoji": "🥅",
+  "sentence": "Our goalkeeper scored a goal using his nose!",
+  "cn": "我们的守门员用鼻子进了一球！"
+ },
+ "goat": {
+  "emoji": "🐐",
+  "sentence": "The hungry goat ate my homework, my hat, and everything.",
+  "cn": "饿坏了的山羊吃了我的作业、帽子，还有一切。"
+ },
+ "gold": {
+  "emoji": "🥇",
+  "sentence": "Grandpa keeps his gold medal next to the biscuit tin.",
+  "cn": "爷爷把金牌放在饼干盒旁边收着。"
+ },
+ "golf": {
+  "emoji": "⛳",
+  "sentence": "Playing golf, Dad hit the ball into the ice cream van.",
+  "cn": "打高尔夫时，爸爸把球打进了冰淇淋车里。"
+ },
+ "good": {
+  "emoji": "👍",
+  "sentence": "Even grumpy cats know a warm lap feels good.",
+  "cn": "就连脾气坏的小猫也知道，暖乎乎的膝盖最舒服。"
+ },
+ "goodbye": {
+  "emoji": "👋",
+  "sentence": "The parrot shouted goodbye all night and kept everyone awake.",
+  "cn": "鹦鹉整晚喊着再见，吵得大家都睡不着。"
+ },
+ "granddaughter": {
+  "emoji": "👧",
+  "sentence": "Grandma's granddaughter baked a cake shaped like Grandma herself.",
+  "cn": "奶奶的孙女做了一个奶奶形状的蛋糕。"
+ },
+ "grandfather": {
+  "emoji": "👴",
+  "sentence": "My grandfather tells jokes older than the dinosaurs.",
+  "cn": "我爷爷讲的笑话比恐龙还古老。"
+ },
+ "grandma": {
+  "emoji": "👵",
+  "sentence": "Grandma's porridge is so good even the cat queues up.",
+  "cn": "奶奶煮的粥太香了，连猫都排队等着。"
+ },
+ "grandmother": {
+  "emoji": "👵",
+  "sentence": "My grandmother can whistle louder than the school bell.",
+  "cn": "我奶奶吹口哨比学校的铃声还响。"
+ },
+ "grandpa": {
+  "emoji": "👴",
+  "sentence": "Grandpa grows giant pumpkins and names them all.",
+  "cn": "爷爷种的南瓜超大，还给每个都起了名字。"
+ },
+ "grandson": {
+  "emoji": "👦",
+  "sentence": "Grandpa's grandson fixed the telly by wiggling the wire.",
+  "cn": "爷爷的孙子扭了扭电线，就把电视修好了。"
+ },
+ "grape": {
+  "emoji": "🍇",
+  "sentence": "A snail climbed the vine to taste one juicy grape.",
+  "cn": "蜗牛爬上藤蔓，只为尝一颗多汁的葡萄。"
+ },
+ "grass": {
+  "emoji": "🌿",
+  "sentence": "The cow mowed the grass by eating it, row by row.",
+  "cn": "奶牛一行一行地吃草，顺便把草坪修剪了。"
+ },
+ "green": {
+  "emoji": "🟢",
+  "sentence": "The dragon turned green after eating too many peas.",
+  "cn": "恐龙吃了太多豌豆，整个人都变绿了。"
+ },
+ "group": {
+  "emoji": "👥",
+  "sentence": "A group of penguins waddled past, late for swimming lessons.",
+  "cn": "一群企鹅摇摇摆摆地走过，去上游泳课要迟到了。"
+ },
+ "grow": {
+  "emoji": "🌱",
+  "sentence": "Sunflowers grow taller than Dad if you water them daily.",
+  "cn": "只要每天浇水，向日葵会长得比爸爸还高。"
+ },
+ "grown-up": {
+  "emoji": "🧑",
+  "sentence": "Every grown-up still secretly wants a go on the slide.",
+  "cn": "每个大人都偷偷想玩一次滑梯。"
+ },
+ "guitar": {
+  "emoji": "🎸",
+  "sentence": "My cat strums the guitar whenever I sing badly.",
+  "cn": "我一唱歌跑调，猫咪就弹起吉他抗议。"
+ },
+ "gym": {
+  "emoji": "🏋️",
+  "sentence": "Our PE teacher treats the gym like a superhero training camp.",
+  "cn": "体育老师把体育馆当成超级英雄训练营。"
+ },
+ "hand": {
+  "emoji": "✋",
+  "sentence": "The monkey shook my hand and stole my banana.",
+  "cn": "猴子跟我握了握手，顺走了我的香蕉。"
+ },
+ "handbag": {
+  "emoji": "👜",
+  "sentence": "Gran keeps biscuits, string, and a whistle inside her handbag.",
+  "cn": "奶奶的手提包里装着饼干、绳子和一个哨子。"
+ },
+ "happy": {
+  "emoji": "😊",
+  "sentence": "The happy hippo splashed until the whole zoo was soaked.",
+  "cn": "开心的河马扑腾个不停，把整个动物园都溅湿了。"
+ },
+ "hat": {
+  "emoji": "👒",
+  "sentence": "The scarecrow's hat is home to three chatty sparrows.",
+  "cn": "稻草人的帽子里住着三只叽叽喳喳的麻雀。"
+ },
+ "hear": {
+  "emoji": "👂",
+  "sentence": "Rabbits hear you open the carrot bag from miles away.",
+  "cn": "兔子隔好几里地就能听见你打开胡萝卜袋。"
+ },
+ "helicopter": {
+  "emoji": "🚁",
+  "sentence": "A dragonfly is just a tiny helicopter with no pilot.",
+  "cn": "蜻蜓其实就是一架没有飞行员的小直升机。"
+ },
+ "hello": {
+  "emoji": "👋",
+  "sentence": "My echo said hello before I even opened my mouth.",
+  "cn": "我还没张嘴，回声就先跟我说了你好。"
+ },
+ "helmet": {
+  "emoji": "⛑️",
+  "sentence": "Even tortoises wear their shells like a built-in helmet.",
+  "cn": "乌龟的壳就像随身自带的头盔。"
+ },
+ "help": {
+  "emoji": "🆘",
+  "sentence": "The tiny ant needed help carrying a crumb twice its size.",
+  "cn": "小蚂蚁搬不动比它大两倍的面包屑，只好求助。"
+ },
+ "hide": {
+  "emoji": "🙈",
+  "sentence": "Elephants cannot hide behind lampposts, however hard they try.",
+  "cn": "大象再怎么使劲，也藏不到路灯杆后面。"
+ },
+ "hill": {
+  "emoji": "⛰️",
+  "sentence": "We cycled up the hill and rolled down like dumplings.",
+  "cn": "我们骑车冲上山坡，再像饺子一样滚下来。"
+ },
+ "hippo": {
+  "emoji": "🦛",
+  "sentence": "The hippo's best dance move is the muddy belly flop.",
+  "cn": "河马最拿手的舞蹈动作是泥浆肚皮摔。"
+ },
+ "hit": {
+  "emoji": "🥊",
+  "sentence": "The pinata finally burst when Grandpa hit it accidentally.",
+  "cn": "爷爷不小心一拳打中，皮纳塔终于炸开了。"
+ },
+ "hockey": {
+  "emoji": "🏑",
+  "sentence": "We play hockey with brooms when the real sticks vanish.",
+  "cn": "球棍不见的时候，我们就拿扫帚打曲棍球。"
+ },
+ "hole": {
+  "emoji": "🕳️",
+  "sentence": "The rabbit's hole has a doormat and a tiny bell.",
+  "cn": "兔子洞口有块门垫，还挂着个小铃铛。"
+ },
+ "holiday": {
+  "emoji": "🏖️",
+  "sentence": "On holiday, even Dad's flip-flops went swimming without him.",
+  "cn": "度假时，连爸爸的人字拖都自己下水游了起来。"
+ },
+ "home": {
+  "emoji": "🏠",
+  "sentence": "Our snail carries its home and never pays rent.",
+  "cn": "蜗牛随身背着家，从来不用交房租。"
+ },
+ "homework": {
+  "emoji": "📝",
+  "sentence": "My dog ate my homework, then asked for seconds.",
+  "cn": "我的狗把作业吃了，还想要再来一份。"
+ },
+ "honey": {
+  "emoji": "🍯",
+  "sentence": "The bear stole the honey and blamed the bees.",
+  "cn": "熊偷了蜂蜜，还赖到蜜蜂头上。"
+ },
+ "hooray": {
+  "emoji": "🙌",
+  "sentence": "Hooray! Snow day! The whole class cheered at once.",
+  "cn": "万岁！下雪啦！全班同学一起欢呼起来。"
+ },
+ "horse": {
+  "emoji": "🐴",
+  "sentence": "The horse ate apples straight from my lunchbox.",
+  "cn": "那匹马直接从我的午餐盒里吃苹果。"
+ },
+ "hospital": {
+  "emoji": "🏥",
+  "sentence": "Even the giraffe has to duck when it visits the hospital.",
+  "cn": "长颈鹿去医院也得低头弯腰才行。"
+ },
+ "hot": {
+  "emoji": "🔥",
+  "sentence": "The chilli was so hot even the dragon drank milk.",
+  "cn": "辣椒辣得连喷火龙都得灌牛奶。"
+ },
+ "hotel": {
+  "emoji": "🏨",
+  "sentence": "Our hotel had a cat who checked everyone in.",
+  "cn": "我们住的酒店有只猫咪负责办入住。"
+ },
+ "hour": {
+  "emoji": "🕐",
+  "sentence": "The queue for the slide took a whole hour.",
+  "cn": "排队玩滑梯整整用了一个小时。"
+ },
+ "house": {
+  "emoji": "🏠",
+  "sentence": "Our house squeaks so much the mice wear earplugs.",
+  "cn": "我们房子吱嘎响个不停，连老鼠都戴上了耳塞。"
+ },
+ "hundred": {
+  "emoji": "💯",
+  "sentence": "My grandpa can eat a hundred peas, one at a time.",
+  "cn": "我爷爷能吃一百颗豌豆，一颗一颗慢慢来。"
+ },
+ "hungry": {
+  "emoji": "🤤",
+  "sentence": "I was so hungry I nearly ate my maths book.",
+  "cn": "我饿得差点把数学书都啃了。"
+ },
+ "hurt": {
+  "emoji": "🤕",
+  "sentence": "The dragon hurt its toe and roared for a plaster.",
+  "cn": "恐龙弄伤了脚趾，吼着要创可贴。"
+ },
+ "husband": {
+  "emoji": "🤵",
+  "sentence": "The queen says her husband makes the best pancakes.",
+  "cn": "女王说她的丈夫煎的松饼最棒。"
+ },
+ "ice": {
+  "emoji": "🧊",
+  "sentence": "The penguins ordered ice cubes in their drinks. Obviously.",
+  "cn": "企鹅点饮料特意加了冰块，这还用说嘛。"
+ },
+ "ice cream": {
+  "emoji": "🍦",
+  "sentence": "My ice cream melted faster than I could say sprinkles.",
+  "cn": "我还没来得及喊一声\"加糖屑\"，冰淇淋就化了。"
+ },
+ "ice skates": {
+  "emoji": "⛸️",
+  "sentence": "Grandma's ice skates from 1960 still glide like new.",
+  "cn": "奶奶1960年的冰鞋滑起来还跟新的一样。"
+ },
+ "ice skating": {
+  "emoji": "⛸️",
+  "sentence": "Penguins are basically ice skating champions wearing fancy suits.",
+  "cn": "企鹅简直就是穿着礼服的滑冰冠军。"
+ },
+ "idea": {
+  "emoji": "💡",
+  "sentence": "Brilliant idea: a rocket powered entirely by beans.",
+  "cn": "绝妙的主意：造一枚全靠豆子当燃料的火箭。"
+ },
+ "ill": {
+  "emoji": "🤒",
+  "sentence": "The dragon was ill, so it breathed only tiny smoke rings.",
+  "cn": "恐龙生病了，只能喷出一个个小小的烟圈。"
+ },
+ "important": {
+  "emoji": "❗",
+  "sentence": "The most important rule in our house: never wake the cat.",
+  "cn": "我们家最重要的规矩：千万别吵醒猫。"
+ },
+ "information": {
+  "emoji": "ℹ️",
+  "sentence": "Grandma's old diary holds more information than the internet.",
+  "cn": "奶奶的旧日记本比互联网懂得还多。"
+ },
+ "insect": {
+  "emoji": "🐜",
+  "sentence": "An insect marched across my sandwich carrying a giant crumb.",
+  "cn": "一只昆虫扛着大面包屑，雄赳赳地走过我的三明治。"
+ },
+ "instrument": {
+  "emoji": "🎻",
+  "sentence": "A cricket is nature's tiny violinist, no instrument lessons needed.",
+  "cn": "蟋蟀是大自然的小提琴手，根本不用上乐器课。"
+ },
+ "internet": {
+  "emoji": "🌐",
+  "sentence": "Grandpa says the internet is smaller than his shoe collection.",
+  "cn": "爷爷说互联网还没有他的鞋子收藏多。"
+ },
+ "invitation": {
+  "emoji": "💌",
+  "sentence": "An invitation to the squirrel party arrived by acorn post.",
+  "cn": "松鼠派对的请柬是通过橡果邮局寄来的。"
+ },
+ "invite": {
+  "emoji": "💌",
+  "sentence": "Penguins invite polar bears to parties, but never to swimming.",
+  "cn": "企鹅会请北极熊参加派对，但从不请它下水游泳。"
+ },
+ "island": {
+  "emoji": "🏝️",
+  "sentence": "Our sandcastle island has a drawbridge and a biscuit flag.",
+  "cn": "我们的沙堡岛有吊桥，还插着一面饼干旗。"
+ },
+ "jacket": {
+  "emoji": "🧥",
+  "sentence": "My jacket hides snacks in every single pocket.",
+  "cn": "我的外套每个口袋里都藏着零食。"
+ },
+ "jeans": {
+  "emoji": "👖",
+  "sentence": "Dad's old jeans could stand up all by themselves.",
+  "cn": "爸爸的旧牛仔裤自己就能站着。"
+ },
+ "job": {
+  "emoji": "💼",
+  "sentence": "The cat's job is sleeping, and it works overtime.",
+  "cn": "猫的工作就是睡觉，还经常加班。"
+ },
+ "journalist": {
+  "emoji": "📰",
+  "sentence": "The nosy squirrel is the forest's best journalist.",
+  "cn": "这只爱打听的松鼠是森林里最棒的记者。"
+ },
+ "journey": {
+  "emoji": "🧳",
+  "sentence": "The snail's journey to the lettuce took three whole days.",
+  "cn": "蜗牛去生菜那儿的旅程整整花了三天。"
+ },
+ "juice": {
+  "emoji": "🧃",
+  "sentence": "Squeezing nine oranges made one tiny glass of juice.",
+  "cn": "挤了九个橙子，才得到一小杯果汁。"
+ },
+ "jungle": {
+  "emoji": "🌴",
+  "sentence": "Our jungle of houseplants is secretly planning to take over.",
+  "cn": "我们家那一丛林子里的绿植正密谋占领整个屋子。"
+ },
+ "kangaroo": {
+  "emoji": "🦘",
+  "sentence": "The kangaroo keeps its keys, snacks, and phone in its pocket.",
+  "cn": "袋鼠把钥匙、零食和手机全揣在口袋里。"
+ },
+ "key": {
+  "emoji": "🔑",
+  "sentence": "Grandma's magic key opens the biscuit tin every time.",
+  "cn": "奶奶的神奇钥匙总能打开饼干盒。"
+ },
+ "keyboard": {
+  "emoji": "⌨️",
+  "sentence": "The cat napped on the keyboard and wrote gibberish.",
+  "cn": "猫咪在键盘上打了个盹，写出一堆乱码。"
+ },
+ "kid": {
+  "emoji": "🧒",
+  "sentence": "Every kid knows the best hiding spot is behind the curtains.",
+  "cn": "每个小孩都知道，最好的藏身之处是窗帘后面。"
+ },
+ "king": {
+  "emoji": "👑",
+  "sentence": "The king of the sofa is our fat cat.",
+  "cn": "沙发之王就是我们家那只肥猫。"
+ },
+ "kitchen": {
+  "emoji": "🍳",
+  "sentence": "Grandpa's kitchen smells like pancakes and secret experiments.",
+  "cn": "爷爷的厨房里飘着松饼香，还有神秘实验的味道。"
+ },
+ "kite": {
+  "emoji": "🪁",
+  "sentence": "My kite dragged me all the way across the park.",
+  "cn": "我的风筝拖着我一路跑过了整个公园。"
+ },
+ "kitten": {
+  "emoji": "🐱",
+  "sentence": "Our kitten bravely battles socks twice its size.",
+  "cn": "我们家小猫勇猛地跟比它大两倍的袜子搏斗。"
+ },
+ "kiwi": {
+  "emoji": "🥝",
+  "sentence": "A kiwi is basically a fuzzy brown egg with a secret.",
+  "cn": "猕猴桃其实就是一颗长满绒毛、藏着秘密的褐色的蛋。"
+ },
+ "knife": {
+  "emoji": "🔪",
+  "sentence": "The birthday cake never stands a chance against a knife.",
+  "cn": "生日蛋糕在刀子面前从来撑不过三秒。"
+ },
+ "lake": {
+  "emoji": "🏞️",
+  "sentence": "The duck family sails across the lake every morning, honking.",
+  "cn": "鸭子一家每天早上嘎嘎叫着游过湖面。"
+ },
+ "land": {
+  "emoji": "🛬",
+  "sentence": "The aeroplane landed so softly the babies stayed asleep.",
+  "cn": "飞机降落得轻轻的，宝宝们都没被吵醒。"
+ },
+ "language": {
+  "emoji": "💬",
+  "sentence": "Dolphins have a language full of clicks and giggles.",
+  "cn": "海豚的语言里全是咔嗒声和咯咯笑。"
+ },
+ "laptop": {
+  "emoji": "💻",
+  "sentence": "Dad's laptop is warm, so the cat claims it daily.",
+  "cn": "爸爸的笔记本电脑暖乎乎的，猫每天都要霸占。"
+ },
+ "laugh": {
+  "emoji": "😂",
+  "sentence": "My joke was so bad even the furniture laughed.",
+  "cn": "我的笑话太冷了，连家具都笑了。"
+ },
+ "lazy": {
+  "emoji": "🦥",
+  "sentence": "The lazy sloth took a nap between two naps.",
+  "cn": "懒惰的树懒在两场午觉之间又补了一觉。"
+ },
+ "leaf": {
+  "emoji": "🍃",
+  "sentence": "The caterpillar chose the biggest leaf for its lunch.",
+  "cn": "毛毛虫挑了最大的一片叶子当午餐。"
+ },
+ "learn": {
+  "emoji": "📖",
+  "sentence": "Owls learn quickly, but they never share their notes.",
+  "cn": "猫头鹰学得很快，却从不外借笔记。"
+ },
+ "left": {
+  "emoji": "⬅️",
+  "sentence": "At the tree, turn left and follow the ducklings.",
+  "cn": "到了大树那里，向左转，跟着小鸭子走。"
+ },
+ "leg": {
+  "emoji": "🦵",
+  "sentence": "The flamingo stands on one leg and totally shows off.",
+  "cn": "火烈鸟单腿站立，分明是在炫耀。"
+ },
+ "lemon": {
+  "emoji": "🍋",
+  "sentence": "The lemon pulled a sour face at my brother.",
+  "cn": "柠檬朝我哥哥做了个酸溜溜的鬼脸。"
+ },
+ "lemonade": {
+  "emoji": "🥤",
+  "sentence": "Our lemonade stand sold out in ten whole minutes.",
+  "cn": "我们的柠檬水摊十分钟就卖光了。"
+ },
+ "lesson": {
+  "emoji": "👩‍🏫",
+  "sentence": "The piano lesson ended with a duet for six hands.",
+  "cn": "钢琴课的最后，六只手来了一场合奏。"
+ },
+ "letter": {
+  "emoji": "✉️",
+  "sentence": "Grandma sent a letter with a stamp and a biscuit.",
+  "cn": "奶奶寄来一封信，里面还塞了块饼干。"
+ },
+ "library": {
+  "emoji": "📚",
+  "sentence": "In the library, even the mice read quietly.",
+  "cn": "在图书馆里，连老鼠都安安静静地看书。"
+ },
+ "lie": {
+  "emoji": "🛌",
+  "sentence": "The cat likes to lie on my homework and fall asleep.",
+  "cn": "猫咪最爱躺在我的作业上呼呼大睡。"
+ },
+ "lift": {
+  "emoji": "🛗",
+  "sentence": "The lift is so slow that a snail overtook it yesterday.",
+  "cn": "电梯慢得连蜗牛昨天都超过了它。"
+ },
+ "light": {
+  "emoji": "💡",
+  "sentence": "My school bag is so light that a balloon could carry it.",
+  "cn": "我的书包轻得一个气球就能提走。"
+ },
+ "lion": {
+  "emoji": "🦁",
+  "sentence": "A lion never brushes his mane, it just looks brilliant.",
+  "cn": "狮子从不梳鬃毛，它天生就这么帅气。"
+ },
+ "listen": {
+  "emoji": "👂",
+  "sentence": "Listen! I can hear the ice cream van singing down the road.",
+  "cn": "听！我听见冰淇淋车在街上唱歌啦。"
+ },
+ "living room": {
+  "emoji": "🛋️",
+  "sentence": "Our dog thinks the living room sofa belongs to him.",
+  "cn": "我家狗子觉得客厅沙发是他的地盘。"
+ },
+ "lizard": {
+  "emoji": "🦎",
+  "sentence": "My lizard wears sunglasses because the sun is too bright.",
+  "cn": "我的蜥蜴戴墨镜，因为阳光太刺眼啦。"
+ },
+ "look": {
+  "emoji": "👀",
+  "sentence": "Look! A pigeon is wearing tiny shoes in the park.",
+  "cn": "快看！公园里有只鸽子穿着小鞋子。"
+ },
+ "look for": {
+  "emoji": "🔍",
+  "sentence": "I look for my socks everywhere, then find one on the cat.",
+  "cn": "我到处找袜子，最后在猫身上发现一只。"
+ },
+ "lorry": {
+  "emoji": "🚚",
+  "sentence": "The lorry carried forty thousand ice creams to the beach.",
+  "cn": "卡车拉着四万支冰淇淋去海滩。"
+ },
+ "loud": {
+  "emoji": "🔊",
+  "sentence": "My brother's singing is so loud that the neighbours moved house.",
+  "cn": "我哥唱歌太响，邻居都被吓搬家了。"
+ },
+ "love": {
+  "emoji": "❤️",
+  "sentence": "I love my dog more than one hundred sausages.",
+  "cn": "我爱我的狗，胜过一百根香肠。"
+ },
+ "lucky": {
+  "emoji": "🍀",
+  "sentence": "The lucky penguin found a whole fish behind the fridge.",
+  "cn": "幸运的企鹅在冰箱后面捡到一整条鱼。"
+ },
+ "lunch": {
+  "emoji": "🥪",
+  "sentence": "Grandpa packed a lunch so big it needed a trolley.",
+  "cn": "爷爷带的午饭多得需要一辆手推车。"
+ },
+ "machine": {
+  "emoji": "⚙️",
+  "sentence": "Dad built a machine that makes toast jump onto plates.",
+  "cn": "爸爸造了台机器，能让烤面包跳到盘子上。"
+ },
+ "man": {
+  "emoji": "👨",
+  "sentence": "The man next door waters his garden in his pyjamas.",
+  "cn": "隔壁大叔穿着睡衣在浇花园。"
+ },
+ "mango": {
+  "emoji": "🥭",
+  "sentence": "The mango was so juicy that it splashed my chin.",
+  "cn": "芒果汁水太多，溅得我下巴上都是。"
+ },
+ "map": {
+  "emoji": "🗺️",
+  "sentence": "The pirate's map shows treasure hiding under the school sandpit.",
+  "cn": "海盗的地图显示宝藏就藏在学校的沙坑里。"
+ },
+ "married": {
+  "emoji": "💍",
+  "sentence": "The two odd socks got married inside the washing machine.",
+  "cn": "两只不成对的袜子在洗衣机里结婚了。"
+ },
+ "match": {
+  "emoji": "⚽",
+  "sentence": "Our football match was so exciting that even the referee danced.",
+  "cn": "足球比赛太精彩，连裁判都跳起舞来。"
+ },
+ "maths": {
+  "emoji": "➗",
+  "sentence": "The octopus loves maths because he has eight fingers to count.",
+  "cn": "章鱼最爱数学，因为它有八根手指可以数。"
+ },
+ "meal": {
+  "emoji": "🍱",
+  "sentence": "Grandma cooks a meal so big that the table groans.",
+  "cn": "奶奶做的一顿饭多得把桌子都压得直哼哼。"
+ },
+ "meat": {
+  "emoji": "🥩",
+  "sentence": "The T-Rex wants meat on top of his birthday cake.",
+  "cn": "霸王龙想在生日蛋糕上放肉。"
+ },
+ "mechanic": {
+  "emoji": "👨‍🔧",
+  "sentence": "The mechanic fixed our car and taught it to purr.",
+  "cn": "机修工修好了车，还教会它发出小猫般的呼噜声。"
+ },
+ "medicine": {
+  "emoji": "💊",
+  "sentence": "The bear takes his medicine with a big spoonful of honey.",
+  "cn": "大熊吃药时要配一大勺蜂蜜。"
+ },
+ "meet": {
+  "emoji": "🤝",
+  "sentence": "\"Pleased to meet you,\" said the spider to the fly.",
+  "cn": "蜘蛛对苍蝇说：很高兴认识你。"
+ },
+ "message": {
+  "emoji": "💬",
+  "sentence": "The pigeon delivered a message that said: more breadcrumbs, please!",
+  "cn": "鸽子送来一条消息：请再多给点面包屑！"
+ },
+ "midday": {
+  "emoji": "🕛",
+  "sentence": "At midday, the sun sits right on top of the sky.",
+  "cn": "正午时分，太阳正好坐在天空的正上方。"
+ },
+ "milk": {
+  "emoji": "🥛",
+  "sentence": "The kitten drank so much milk it wore a milky moustache.",
+  "cn": "小猫牛奶喝太多，嘴边长出了牛奶胡子。"
+ },
+ "milkshake": {
+  "emoji": "🥤",
+  "sentence": "The monkey sipped a banana milkshake as tall as a tower.",
+  "cn": "猴子啜着一杯香蕉奶昔，高得像座塔。"
+ },
+ "mirror": {
+  "emoji": "🪞",
+  "sentence": "The parrot kisses the mirror because it thinks it's another parrot.",
+  "cn": "鹦鹉不停地亲镜子，还以为那是另一只鹦鹉。"
+ },
+ "money": {
+  "emoji": "💰",
+  "sentence": "I saved my money to buy a dragon-sized ice cream.",
+  "cn": "我攒下零花钱，要买一支巨龙那么大的冰淇淋。"
+ },
+ "monkey": {
+  "emoji": "🐒",
+  "sentence": "The monkey stole my banana and left me a pebble.",
+  "cn": "猴子抢走我的香蕉，还给我留了颗小石子。"
+ },
+ "monster": {
+  "emoji": "👹",
+  "sentence": "A tiny monster lives under my bed and eats odd socks.",
+  "cn": "一只小怪物住在我床底，专吃不成对的袜子。"
+ },
+ "moon": {
+  "emoji": "🌙",
+  "sentence": "The moon wears a nightcap and sips cocoa with the stars.",
+  "cn": "月亮戴着睡帽，和星星一起喝热可可。"
+ },
+ "morning": {
+  "emoji": "🌅",
+  "sentence": "Every morning, my cat wakes me by sitting on my head.",
+  "cn": "每天早上，我家猫都坐在我头上叫我起床。"
+ },
+ "mother": {
+  "emoji": "👩",
+  "sentence": "My mother makes pancakes so tall they need a ladder.",
+  "cn": "我妈妈做的煎饼高得需要梯子才够得着。"
+ },
+ "motorbike": {
+  "emoji": "🏍️",
+  "sentence": "Grandad rides his motorbike faster than the postman's bicycle.",
+  "cn": "爷爷骑摩托比邮递员的自行车还快。"
+ },
+ "motorway": {
+  "emoji": "🛣️",
+  "sentence": "The ducks waddled across the motorway and caused a traffic jam.",
+  "cn": "鸭子们摇摇摆摆穿过高速公路，堵住了所有汽车。"
+ },
+ "mountain": {
+  "emoji": "⛰️",
+  "sentence": "The snail climbed the mountain for a week and loved the view.",
+  "cn": "蜗牛爬了一周才到山顶，美美地欣赏风景。"
+ },
+ "mouse": {
+  "emoji": "🖱️",
+  "sentence": "The computer mouse napped beside the keyboard all night long.",
+  "cn": "电脑鼠标趴在键盘旁睡了一整夜。"
+ },
+ "mouth": {
+  "emoji": "👄",
+  "sentence": "The hippo opened its mouth wide and swallowed the melon whole.",
+  "cn": "河马张大嘴巴，一口吞下整个西瓜。"
+ },
+ "movie": {
+  "emoji": "🎬",
+  "sentence": "We watched a movie about a penguin who becomes a pirate.",
+  "cn": "我们看了部电影：一只企鹅当上了海盗。"
+ },
+ "mum": {
+  "emoji": "👩",
+  "sentence": "My mum's hugs are warmer than hot chocolate in winter.",
+  "cn": "妈妈的拥抱比冬天的热可可还暖。"
+ },
+ "museum": {
+  "emoji": "🏛️",
+  "sentence": "The dinosaur bones in the museum still tell jokes to visitors.",
+  "cn": "博物馆里的恐龙骨头还会给游客讲笑话呢。"
+ },
+ "music": {
+  "emoji": "🎵",
+  "sentence": "The penguin dances to music whenever the freezer door opens.",
+  "cn": "冰箱门一开，企鹅就跟着音乐跳起舞来。"
+ },
+ "naughty": {
+  "emoji": "😈",
+  "sentence": "The naughty puppy chewed Dad's slipper and hid the other one.",
+  "cn": "淘气的小狗咬烂爸爸一只拖鞋，还把另一只藏了起来。"
+ },
+ "necklace": {
+  "emoji": "📿",
+  "sentence": "The octopus wears a sparkly necklace on every single arm.",
+  "cn": "章鱼每条胳膊上都戴着一条亮闪闪的项链。"
+ },
+ "nest": {
+  "emoji": "🪺",
+  "sentence": "The hen sat on her nest and hatched four fluffy chicks.",
+  "cn": "母鸡蹲在窝里，孵出了四只毛茸茸的小鸡。"
+ },
+ "net": {
+  "emoji": "🥅",
+  "sentence": "The fish jumped out of the net and waved goodbye.",
+  "cn": "鱼儿跳出渔网，挥手说再见。"
+ },
+ "new": {
+  "emoji": "🆕",
+  "sentence": "My new shoes are so shiny they reflect the sun.",
+  "cn": "我的新鞋亮得都能照出太阳。"
+ },
+ "newspaper": {
+  "emoji": "📰",
+  "sentence": "Grandpa reads the newspaper upside down and still knows all the news.",
+  "cn": "爷爷把报纸倒着读，照样什么都知道。"
+ },
+ "night": {
+  "emoji": "🌃",
+  "sentence": "At night, the stars switch on like tiny fairy lights.",
+  "cn": "夜晚，星星像小彩灯一样一盏盏亮起来。"
+ },
+ "nose": {
+  "emoji": "👃",
+  "sentence": "My dog's nose found the biscuits before I opened the packet.",
+  "cn": "我还没拆包装，狗狗的鼻子就闻到了饼干。"
+ },
+ "number": {
+  "emoji": "🔢",
+  "sentence": "My lucky number is 9 because it looks like a tadpole.",
+  "cn": "我的幸运数字是9，因为它长得像小蝌蚪。"
+ },
+ "nurse": {
+  "emoji": "👩‍⚕️",
+  "sentence": "The nurse bandaged the teddy bear's paw with a rainbow plaster.",
+  "cn": "护士用彩虹创可贴包好了泰迪熊的爪子。"
+ },
+ "ocean": {
+  "emoji": "🌊",
+  "sentence": "A blue whale's song can echo across the whole ocean.",
+  "cn": "蓝鲸的歌声能传遍整片海洋。"
+ },
+ "octopus": {
+  "emoji": "🐙",
+  "sentence": "The octopus plays the drums with eight sticks at once.",
+  "cn": "章鱼打鼓，一次能拿八根鼓槌。"
+ },
+ "office": {
+  "emoji": "🏢",
+  "sentence": "Dad's office chair spins faster than the office lift.",
+  "cn": "爸爸的办公椅转得比电梯还快。"
+ },
+ "old": {
+  "emoji": "👴",
+  "sentence": "My old teddy bear has travelled to ten different countries.",
+  "cn": "我的旧泰迪熊已经去过十个国家啦。"
+ },
+ "olives": {
+  "emoji": "🫒",
+  "sentence": "The chef sprinkled olives on the pizza like tiny green footballs.",
+  "cn": "厨师把橄榄撒在披萨上，像一颗颗小绿足球。"
+ },
+ "onion": {
+  "emoji": "🧅",
+  "sentence": "Chopping an onion makes everyone cry, even the brave knight.",
+  "cn": "切洋葱让所有人流泪，连勇敢的骑士也不例外。"
+ },
+ "online": {
+  "emoji": "🌐",
+  "sentence": "Grandma learned to shop online and bought the whole toy shop.",
+  "cn": "奶奶学会网上购物，把整个玩具店都买回家了。"
+ },
+ "orange": {
+  "emoji": "🍊",
+  "sentence": "The orange rolled off the table and bounced like a small sun.",
+  "cn": "橙子滚下桌子，弹得像个小太阳。"
+ },
+ "page": {
+  "emoji": "📄",
+  "sentence": "The dog ate my homework, every page except the drawings.",
+  "cn": "狗狗吃掉我的作业，唯独没吃画着图的那几页。"
+ },
+ "paint": {
+  "emoji": "🎨",
+  "sentence": "I paint with my fingers, my elbows and sometimes my nose.",
+  "cn": "我用手指、胳膊肘画画，有时还用鼻子。"
+ },
+ "painting": {
+  "emoji": "🖼️",
+  "sentence": "My painting of Mum looks exactly like a smiling potato.",
+  "cn": "我画的妈妈像一个大大的微笑土豆。"
+ },
+ "pancake": {
+  "emoji": "🥞",
+  "sentence": "The pancake flipped so high it landed on Grandpa's head.",
+  "cn": "煎饼翻得太高，落在了爷爷的头上。"
+ },
+ "panda": {
+  "emoji": "🐼",
+  "sentence": "The panda eats bamboo all day and naps between bites.",
+  "cn": "熊猫整天吃竹子，咬一口打个盹。"
+ },
+ "paper": {
+  "emoji": "📃",
+  "sentence": "The paper aeroplane flew over the fence and never came back.",
+  "cn": "纸飞机飞过篱笆，再也没有回来。"
+ },
+ "park": {
+  "emoji": "🏞️",
+  "sentence": "The squirrels in the park hold secret meetings inside the oak tree.",
+  "cn": "公园里的松鼠在大橡树里开秘密会议。"
+ },
+ "parrot": {
+  "emoji": "🦜",
+  "sentence": "The parrot learned to say \"More cake, please!\" before my name.",
+  "cn": "鹦鹉学会说“再来块蛋糕吧”，比学会我的名字还早。"
+ },
+ "party": {
+  "emoji": "🎉",
+  "sentence": "The guinea pig wore a party hat bigger than himself.",
+  "cn": "豚鼠戴着一顶比自己还大的派对帽。"
+ },
+ "pasta": {
+  "emoji": "🍝",
+  "sentence": "The pasta was so long it needed two plates and a ladder.",
+  "cn": "这根意面长得需要两个盘子外加一架梯子。"
+ },
+ "pear": {
+  "emoji": "🍐",
+  "sentence": "The pear wore a winter coat because it felt a bit chilly.",
+  "cn": "梨觉得有点冷，给自己穿了件冬衣。"
+ },
+ "pen": {
+  "emoji": "🖊️",
+  "sentence": "My magic pen writes in rainbow colours when I sing.",
+  "cn": "我的魔法笔一听到唱歌就写出彩虹色。"
+ },
+ "pencil": {
+  "emoji": "✏️",
+  "sentence": "The pencil sharpener ate my pencil and burped out shavings.",
+  "cn": "卷笔刀吃掉我的铅笔，还打了个饱嗝吐出刨花。"
+ },
+ "penguin": {
+  "emoji": "🐧",
+  "sentence": "The penguin wears a tuxedo every day, even for breakfast.",
+  "cn": "企鹅天天穿燕尾服，连吃早餐也穿。"
+ },
+ "pepper": {
+  "emoji": "🫑",
+  "sentence": "The green pepper is the only vegetable doing gymnastics in the fridge.",
+  "cn": "青椒是冰箱里唯一在练体操的蔬菜。"
+ },
+ "person": {
+  "emoji": "🧑",
+  "sentence": "Every person in the queue was holding an ice cream cone.",
+  "cn": "排队的每个人手里都拿着一个冰淇淋。"
+ },
+ "pet": {
+  "emoji": "🐾",
+  "sentence": "My pet tortoise is so slow it overtook the sleeping snail.",
+  "cn": "我的宠物乌龟慢悠悠地超过了正在睡觉的蜗牛。"
+ },
+ "phone": {
+  "emoji": "📱",
+  "sentence": "My phone rang at dinner and it was the cat ordering fish.",
+  "cn": "晚饭时我的电话响了，竟是我家猫在订鱼。"
+ },
+ "photo": {
+  "emoji": "📷",
+  "sentence": "Our family photo shows everyone pulling their silliest face.",
+  "cn": "全家福上每个人都做着最搞怪的鬼脸。"
+ },
+ "photographer": {
+  "emoji": "📸",
+  "sentence": "The photographer lay in the mud to snap a smiling frog.",
+  "cn": "摄影师趴在泥里，只为拍一只微笑的青蛙。"
+ },
+ "piano": {
+  "emoji": "🎹",
+  "sentence": "My little brother plays the piano with his toes and giggles.",
+  "cn": "弟弟用脚趾弹钢琴，还咯咯直笑。"
+ },
+ "picnic": {
+  "emoji": "🧺",
+  "sentence": "The ants joined our picnic and ate more cake than us.",
+  "cn": "蚂蚁来参加野餐，蛋糕吃得比我们还多。"
+ },
+ "picture": {
+  "emoji": "🖼️",
+  "sentence": "I drew a picture of our teacher riding a rocket.",
+  "cn": "我画了幅画：老师骑着火箭上天。"
+ },
+ "pie": {
+  "emoji": "🥧",
+  "sentence": "The pie was so enormous that the whole street had a slice.",
+  "cn": "馅饼大到整条街每人都分到一块。"
+ },
+ "pilot": {
+  "emoji": "👨‍✈️",
+  "sentence": "The pilot waved at the birds flying beside our aeroplane.",
+  "cn": "飞行员向飞机旁的小鸟挥手问好。"
+ },
+ "pineapple": {
+  "emoji": "🍍",
+  "sentence": "The pineapple wears a spiky crown but rules no kingdom.",
+  "cn": "菠萝戴着刺刺的皇冠，却谁的王国也没统治。"
+ },
+ "pink": {
+  "emoji": "💗",
+  "sentence": "Grandma dyed her poodle pink and it looks like candyfloss.",
+  "cn": "奶奶把贵宾犬染成粉色，看起来像团棉花糖。"
+ },
+ "pirate": {
+  "emoji": "🏴‍☠️",
+  "sentence": "The pirate's parrot steals the treasure map and hides it.",
+  "cn": "海盗的鹦鹉偷走藏宝图还藏了起来。"
+ },
+ "pizza": {
+  "emoji": "🍕",
+  "sentence": "The pizza was so big we used a skateboard to carry it.",
+  "cn": "披萨大到要用滑板才能端上桌。"
+ },
+ "plane": {
+  "emoji": "✈️",
+  "sentence": "Our plane flew so high it tickled the clouds' tummies.",
+  "cn": "飞机飞得太高，把云朵的肚子都挠痒了。"
+ },
+ "planet": {
+  "emoji": "🪐",
+  "sentence": "The planet Saturn wears a ring but never gets married.",
+  "cn": "土星戴着圆环，却从来没有结过婚。"
+ },
+ "plant": {
+  "emoji": "🌱",
+  "sentence": "My plant grew so tall it knocked on the upstairs window.",
+  "cn": "我种的植物长得都能敲二楼的窗户了。"
+ },
+ "plate": {
+  "emoji": "🍽️",
+  "sentence": "The puppy licked his plate clean, then licked the table too.",
+  "cn": "小狗把盘子舔得干干净净，顺便把桌子也舔了。"
+ },
+ "platform": {
+  "emoji": "🚉",
+  "sentence": "Our train left from platform nine, just like in the magic stories.",
+  "cn": "我们的火车从九号站台出发，就像魔法故事里一样。"
+ },
+ "play": {
+  "emoji": "🎮",
+  "sentence": "The puppies play tag in the garden all afternoon.",
+  "cn": "小狗们在花园里追来跑去玩了一下午。"
+ },
+ "player": {
+  "emoji": "⛹️",
+  "sentence": "The football player scored a goal and celebrated with a cartwheel.",
+  "cn": "球员进了一球，翻了个跟头庆祝。"
+ },
+ "playground": {
+  "emoji": "🛝",
+  "sentence": "The slide in the playground is taller than the school itself.",
+  "cn": "操场上的滑梯比学校大楼还高。"
+ },
+ "pleased": {
+  "emoji": "😊",
+  "sentence": "The cat looked very pleased after stealing the last sardine.",
+  "cn": "猫咪偷到最后一根沙丁鱼，得意极了。"
+ },
+ "point": {
+  "emoji": "👉",
+  "sentence": "Point at the clown and he will honk his big red nose.",
+  "cn": "你指一下小丑，他就会按响他的大红鼻子。"
+ },
+ "polar bear": {
+  "emoji": "🐻‍❄️",
+  "sentence": "The polar bear wears sunglasses because the snow is too bright.",
+  "cn": "北极熊戴上墨镜，因为雪地太晃眼啦。"
+ },
+ "police officer": {
+  "emoji": "👮",
+  "sentence": "The police officer helped the duck family cross the busy road.",
+  "cn": "警察帮鸭子一家穿过了热闹的马路。"
+ },
+ "pool": {
+  "emoji": "🏊",
+  "sentence": "The pool was so cold that even the fish wore scarves.",
+  "cn": "泳池冷得连鱼都想围上围巾。"
+ },
+ "pop music": {
+  "emoji": "🎤",
+  "sentence": "Gran sings pop music in the shower louder than the radio.",
+  "cn": "奶奶洗澡时唱流行歌，比收音机还响。"
+ },
+ "pop star": {
+  "emoji": "🎤",
+  "sentence": "The pop star sang so loudly the microphone begged for mercy.",
+  "cn": "这位流行歌星唱得太响，麦克风都求饶了。"
+ },
+ "post": {
+  "emoji": "📮",
+  "sentence": "She posted the letter, then posted her mitten by mistake!",
+  "cn": "她寄出了信，却把手套也一起寄走了！"
+ },
+ "post office": {
+  "emoji": "🏤",
+  "sentence": "The post office smells of stamps and fifty kinds of biscuits.",
+  "cn": "这家邮局里飘着邮票和五十种饼干的香味。"
+ },
+ "postcard": {
+  "emoji": "💌",
+  "sentence": "My postcard swam the sea before a seagull sat on it.",
+  "cn": "我的明信片漂过大海，还被一只海鸥坐过。"
+ },
+ "poster": {
+  "emoji": "🖼️",
+  "sentence": "I stuck a dinosaur poster above my bed to scare monsters.",
+  "cn": "我在床头贴了张恐龙海报，专门吓跑怪物。"
+ },
+ "potato": {
+  "emoji": "🥔",
+  "sentence": "A potato sat in the cupboard dreaming of becoming chips.",
+  "cn": "一个土豆躺在橱柜里，梦想着变成薯条。"
+ },
+ "present": {
+  "emoji": "🎁",
+  "sentence": "My present wiggled — it was a puppy wearing a bow!",
+  "cn": "我的礼物在动——原来是一只系着蝴蝶结的小狗！"
+ },
+ "prize": {
+  "emoji": "🏆",
+  "sentence": "Our hamster won a prize for the world's roundest cheeks.",
+  "cn": "我们家仓鼠凭世界上最圆的脸蛋拿了奖。"
+ },
+ "programme": {
+  "emoji": "📺",
+  "sentence": "Grandad's favourite TV programme is just sheep chewing grass quietly.",
+  "cn": "爷爷最爱的电视节目就是看羊安静地嚼草。"
+ },
+ "push": {
+  "emoji": "💪",
+  "sentence": "Please don't push the trolley — my cat is driving it!",
+  "cn": "别推购物车——上面开车的可是我的猫！"
+ },
+ "puppy": {
+  "emoji": "🐶",
+  "sentence": "The puppy ate my homework, then ate my teacher's sandwich.",
+  "cn": "小狗吃掉了我的作业，又吃了老师的三明治。"
+ },
+ "purple": {
+  "emoji": "🟣",
+  "sentence": "I painted the dragon purple so it would match my socks.",
+  "cn": "我把龙涂成紫色，好配我的袜子。"
+ },
+ "puzzle": {
+  "emoji": "🧩",
+  "sentence": "The puzzle had one piece left — the dog looked guilty.",
+  "cn": "拼图还差一块——狗狗一脸心虚。"
+ },
+ "queen": {
+  "emoji": "👸",
+  "sentence": "The queen made her corgis knights of the royal sofa.",
+  "cn": "女王封她的柯基犬为皇家沙发骑士。"
+ },
+ "question": {
+  "emoji": "❓",
+  "sentence": "The teacher asked a question, and my tummy answered first.",
+  "cn": "老师刚提问，我的肚子先咕噜了一声。"
+ },
+ "quick": {
+  "emoji": "⚡",
+  "sentence": "My brother is quick — dinner disappears before I taste it.",
+  "cn": "我哥手快极了——我还没尝出味道，晚饭就没了。"
+ },
+ "quiet": {
+  "emoji": "🤫",
+  "sentence": "Keep quiet — the baby dragon is sleeping under the stairs.",
+  "cn": "小声点——小龙正在楼梯下睡觉呢。"
+ },
+ "rabbit": {
+  "emoji": "🐰",
+  "sentence": "My rabbit hops upstairs faster than I walk on flat ground.",
+  "cn": "我家兔子蹦上楼梯，比我平地走路还快。"
+ },
+ "race": {
+  "emoji": "🏁",
+  "sentence": "We had a race to the ice cream van. Tortoise won!",
+  "cn": "我们比赛跑向冰淇淋车——乌龟赢了！"
+ },
+ "racing": {
+  "emoji": "🏎️",
+  "sentence": "Our racing car is so fast it overtakes yesterday.",
+  "cn": "我们的赛车快得连昨天都能超过去。"
+ },
+ "radio": {
+  "emoji": "📻",
+  "sentence": "Grandad's radio only plays songs from one hundred years ago.",
+  "cn": "爷爷的收音机只放一百年前的歌。"
+ },
+ "railway": {
+  "emoji": "🛤️",
+  "sentence": "The snail spent its whole holiday crossing the railway track.",
+  "cn": "蜗牛花了整个假期才穿过铁轨。"
+ },
+ "rain": {
+  "emoji": "🌧️",
+  "sentence": "The rain fell so hard that fish brought umbrellas.",
+  "cn": "雨下得太大，鱼儿都打起了伞。"
+ },
+ "rainbow": {
+  "emoji": "🌈",
+  "sentence": "The rainbow lost its purple — my brother used it for paint.",
+  "cn": "彩虹丢了紫色——被我弟弟拿去画画了。"
+ },
+ "read": {
+  "emoji": "📖",
+  "sentence": "I read a book about glue. I couldn't put it down.",
+  "cn": "我读了本讲胶水的书，根本放不下来。"
+ },
+ "red": {
+  "emoji": "🔴",
+  "sentence": "The chameleon turned red because it forgot its homework.",
+  "cn": "变色龙忘了写作业，羞得满脸通红。"
+ },
+ "repair": {
+  "emoji": "🔧",
+  "sentence": "Dad tried to repair the toaster, and now it makes toast soup.",
+  "cn": "爸爸修面包机，结果把它修成了“面包汤”。"
+ },
+ "repeat": {
+  "emoji": "🔁",
+  "sentence": "The parrot repeats everything, even Dad's snoring at night.",
+  "cn": "鹦鹉什么都学，连爸爸晚上的呼噜声都学。"
+ },
+ "restaurant": {
+  "emoji": "🍽️",
+  "sentence": "The fancy restaurant gave my broccoli a tiny gold crown.",
+  "cn": "那家高级餐厅给我的西兰花戴了顶小金冠。"
+ },
+ "rice": {
+  "emoji": "🍚",
+  "sentence": "The baby dropped rice everywhere, and the pigeons threw a party.",
+  "cn": "小宝宝米饭撒了一地，鸽子们开了派对。"
+ },
+ "rich": {
+  "emoji": "💰",
+  "sentence": "If my cat were rich, it would buy a gold mouse.",
+  "cn": "要是我家猫很有钱，它一定买个金老鼠。"
+ },
+ "ride": {
+  "emoji": "🚴",
+  "sentence": "Dad rides his bike to work, racing the pigeons every morning.",
+  "cn": "爸爸每天骑车上班，一路和鸽子比赛。"
+ },
+ "right": {
+  "emoji": "✅",
+  "sentence": "You got the answer right — the elephant's name is Kevin!",
+  "cn": "你答对了——那头大象就叫凯文！"
+ },
+ "ring": {
+  "emoji": "💍",
+  "sentence": "Grandpa lost his ring in the garden; the worm found it.",
+  "cn": "爷爷把戒指丢在了花园里，蚯蚓帮忙找到了。"
+ },
+ "river": {
+  "emoji": "🏞️",
+  "sentence": "The river giggled as it carried my rubber duck to sea.",
+  "cn": "小河咯咯笑着，把我的橡皮鸭送去了大海。"
+ },
+ "road": {
+  "emoji": "🛣️",
+  "sentence": "The ducks crossed the road because the grass looked greener.",
+  "cn": "鸭子们穿过马路，因为那边的草看起来更绿。"
+ },
+ "robot": {
+  "emoji": "🤖",
+  "sentence": "Our new robot does the washing-up, then hides the socks.",
+  "cn": "我们家新机器人会洗碗，然后藏起袜子。"
+ },
+ "rock": {
+  "emoji": "🪨",
+  "sentence": "That rock outside looks exactly like a sleeping tortoise.",
+  "cn": "外面那块大石头活像一只睡着的乌龟。"
+ },
+ "rock music": {
+  "emoji": "🎸",
+  "sentence": "Grandma plays rock music so loudly that the plates dance.",
+  "cn": "奶奶放摇滚乐声音超大，盘子都跟着跳舞。"
+ },
+ "rocket": {
+  "emoji": "🚀",
+  "sentence": "Our rocket reached the moon before Dad finished the sandwiches.",
+  "cn": "火箭都到月球了，爸爸的三明治还没做好。"
+ },
+ "roller skates": {
+  "emoji": "🛼",
+  "sentence": "Gran put on her roller skates and zoomed past the postman.",
+  "cn": "奶奶穿上轮滑鞋，嗖地一下超过了邮递员。"
+ },
+ "roller skating": {
+  "emoji": "🛼",
+  "sentence": "The penguin went roller skating and beat everyone in town.",
+  "cn": "企鹅去玩轮滑，赢遍了全镇的人。"
+ },
+ "round": {
+  "emoji": "⭕",
+  "sentence": "Mum's pancakes are perfectly round, like little edible frisbees.",
+  "cn": "妈妈做的煎饼圆圆的，像能吃的小飞盘。"
+ },
+ "rucksack": {
+  "emoji": "🎒",
+  "sentence": "My rucksack is so heavy it probably contains a small elephant.",
+  "cn": "我的背包重得像装了一头小象。"
+ },
+ "ruler": {
+  "emoji": "📏",
+  "sentence": "I measured my tongue with a ruler — nine centimetres of mischief!",
+  "cn": "我用尺子量了量舌头——足足九厘米的调皮！"
+ },
+ "run": {
+  "emoji": "🏃",
+  "sentence": "I run to the bus, and the bus runs away faster.",
+  "cn": "我跑向公交车，公交车却跑得更快。"
+ },
+ "sad": {
+  "emoji": "😢",
+  "sentence": "The sad ice lolly melted because nobody ate it.",
+  "cn": "伤心的冰棍没人吃，自己哭化了。"
+ },
+ "safe": {
+  "emoji": "🛡️",
+  "sentence": "Under my blanket, I'm safe from spiders, dragons, and vegetables.",
+  "cn": "躲进被窝，蜘蛛、恶龙和蔬菜都伤不到我。"
+ },
+ "sail": {
+  "emoji": "⛵",
+  "sentence": "Pirates sail the seven seas, but Grandad only sails the pond.",
+  "cn": "海盗航行七大洋，爷爷只在他的小池塘里开船。"
+ },
+ "salad": {
+  "emoji": "🥗",
+  "sentence": "The rabbit ordered a giant salad and tipped with a carrot.",
+  "cn": "兔子点了一份超大沙拉，还用胡萝卜付了小费。"
+ },
+ "salt": {
+  "emoji": "🧂",
+  "sentence": "Dad tipped the salt, and now the soup tastes of the sea.",
+  "cn": "爸爸盐放多了，汤喝起来像海水。"
+ },
+ "sand": {
+  "emoji": "🏖️",
+  "sentence": "I hid Dad's car keys in the sand. They're still there.",
+  "cn": "我把爸爸的车钥匙埋进了沙子，现在还没找到呢。"
+ },
+ "sandwich": {
+  "emoji": "🥪",
+  "sentence": "My sandwich was so tall, I needed a ladder to bite it.",
+  "cn": "我的三明治太高了，得搬梯子才咬得到。"
+ },
+ "sausage": {
+  "emoji": "🌭",
+  "sentence": "The sausage rolled off the plate and started its own adventure.",
+  "cn": "香肠从盘子里滚出来，自己去冒险了。"
+ },
+ "say": {
+  "emoji": "💬",
+  "sentence": "Teddy bears say nothing, but they hear all your secrets.",
+  "cn": "泰迪熊什么也不说，却听走了你所有的秘密。"
+ },
+ "scarf": {
+  "emoji": "🧣",
+  "sentence": "Grandma knitted a scarf so long it reaches the next street.",
+  "cn": "奶奶织的围巾太长，都能伸到下一条街了。"
+ },
+ "scary": {
+  "emoji": "👻",
+  "sentence": "The scary monster under my bed is scared of my socks.",
+  "cn": "床底下那只吓人的怪物，最怕我的臭袜子。"
+ },
+ "school": {
+  "emoji": "🏫",
+  "sentence": "Our school hamster listens better than most of the pupils.",
+  "cn": "我们学校的仓鼠比大多数同学上课都认真。"
+ },
+ "science": {
+  "emoji": "🔬",
+  "sentence": "In science, we made a volcano, and the ceiling turned orange.",
+  "cn": "科学课上我们做火山实验，天花板都变成橙色了。"
+ },
+ "scissors": {
+  "emoji": "✂️",
+  "sentence": "The scissors only cut zigzags — they think straight lines are boring.",
+  "cn": "剪刀只会剪锯齿——它们觉得直线太无聊了。"
+ },
+ "score": {
+  "emoji": "🥅",
+  "sentence": "I scored a goal, and even the goalkeeper clapped.",
+  "cn": "我进了一球，连守门员都鼓起掌来。"
+ },
+ "screen": {
+  "emoji": "🖥️",
+  "sentence": "The screen froze, and Dad tried talking to it slowly.",
+  "cn": "屏幕卡住了，爸爸还慢慢地跟它讲道理。"
+ },
+ "sea": {
+  "emoji": "🌊",
+  "sentence": "The sea stole Dad's hat and gave it to a crab.",
+  "cn": "大海抢走爸爸的帽子，送给了螃蟹。"
+ },
+ "search": {
+  "emoji": "🔍",
+  "sentence": "We searched everywhere for my sock — the dog wore it.",
+  "cn": "全家都在找我的袜子——原来它在狗狗头上。"
+ },
+ "seat": {
+  "emoji": "💺",
+  "sentence": "I saved Grandad a seat, and the cat took it first.",
+  "cn": "我给爷爷留了座位，结果被猫先坐了。"
+ },
+ "second": {
+  "emoji": "2️⃣",
+  "sentence": "I came second in the race — right behind a snail.",
+  "cn": "我赛跑得了第二名——就输给了蜗牛。"
+ },
+ "secret": {
+  "emoji": "🙊",
+  "sentence": "My dog knows a secret, but he trades it for biscuits.",
+  "cn": "我家狗知道一个秘密，不过得拿饼干来换。"
+ },
+ "see": {
+  "emoji": "👀",
+  "sentence": "Owls see everything at night, even your sneaky midnight biscuits.",
+  "cn": "猫头鹰夜里什么都能看见，包括你偷偷吃的饼干。"
+ },
+ "see you": {
+  "emoji": "👋",
+  "sentence": "See you later, alligator — after while, crocodile!",
+  "cn": "回头见，小鳄鱼——待会儿见，大鳄鱼！"
+ },
+ "send": {
+  "emoji": "📤",
+  "sentence": "I'll send you a letter written in invisible lemon juice.",
+  "cn": "我要给你寄封用柠檬汁写的隐形信。"
+ },
+ "shampoo": {
+  "emoji": "🧴",
+  "sentence": "Dad used my shampoo, and now his hair smells like strawberries.",
+  "cn": "爸爸用了我的洗发水，头发现在是草莓味的。"
+ },
+ "shape": {
+  "emoji": "🔷",
+  "sentence": "Clouds change shape until they look exactly like my hamster.",
+  "cn": "云朵不停变形，最后活像我家仓鼠。"
+ },
+ "shark": {
+  "emoji": "🦈",
+  "sentence": "The shark opened a sandwich shop, but only sold fish sandwiches.",
+  "cn": "鲨鱼开了家三明治店，只卖鱼肉馅的。"
+ },
+ "sheep": {
+  "emoji": "🐑",
+  "sentence": "The sheep ate the farmer's cap and then blamed a cloud.",
+  "cn": "绵羊吃掉了农夫的帽子，还赖说是云。"
+ },
+ "shell": {
+  "emoji": "🐚",
+  "sentence": "I put a shell to my ear and heard the sea giggling.",
+  "cn": "把贝壳贴在耳边，能听见大海在偷笑。"
+ },
+ "ship": {
+  "emoji": "🚢",
+  "sentence": "The toy ship sailed the bathtub and conquered Bubble Mountain.",
+  "cn": "玩具船驶过浴缸，征服了泡泡山。"
+ },
+ "shirt": {
+  "emoji": "👕",
+  "sentence": "My little brother wore his shirt backwards and started a fashion.",
+  "cn": "弟弟反穿衬衫，居然带动了新潮流。"
+ },
+ "shoe": {
+  "emoji": "👟",
+  "sentence": "My shoe went squeak squeak all the way to the library.",
+  "cn": "我的鞋子一路吱吱响，响到了图书馆。"
+ },
+ "shop": {
+  "emoji": "🏪",
+  "sentence": "The little shop closes just when my pocket money wakes up.",
+  "cn": "商店总在我零花钱刚醒的时候关门。"
+ },
+ "shopping": {
+  "emoji": "🛍️",
+  "sentence": "We went shopping for bread and came home with a piano.",
+  "cn": "本来只去买面包，结果抱了架钢琴回家。"
+ },
+ "shopping centre": {
+  "emoji": "🏬",
+  "sentence": "The shopping centre has a fountain, and pigeons swim there for free.",
+  "cn": "购物中心有喷泉，鸽子们免费在那儿游泳。"
+ },
+ "shorts": {
+  "emoji": "🩳",
+  "sentence": "Grandad wears his shorts in the snow and says it's summer.",
+  "cn": "爷爷大雪天还穿短裤，说这就是夏天。"
+ },
+ "shout": {
+  "emoji": "📢",
+  "sentence": "Don't shout in the library — the books frighten easily.",
+  "cn": "图书馆里别大喊大叫——书胆子很小的。"
+ },
+ "shower": {
+  "emoji": "🚿",
+  "sentence": "I sing in the shower, and the towels always applaud.",
+  "cn": "我在淋浴时唱歌，毛巾总是热烈鼓掌。"
+ },
+ "sick": {
+  "emoji": "🤒",
+  "sentence": "I felt sick, but the broccoli looked even more worried.",
+  "cn": "我觉得不舒服，可西兰花看起来更害怕。"
+ },
+ "silly": {
+  "emoji": "🤪",
+  "sentence": "My silly dog chases his tail and never catches it.",
+  "cn": "我家傻狗追自己的尾巴，永远追不上。"
+ },
+ "silver": {
+  "emoji": "🥈",
+  "sentence": "The snail won a silver medal for the slowest race ever.",
+  "cn": "蜗牛凭史上最慢比赛拿了银牌。"
+ },
+ "sing": {
+  "emoji": "🎶",
+  "sentence": "I sing to my plants, and they grow twice as tall.",
+  "cn": "我给植物唱歌，它们长得比谁都高。"
+ },
+ "singer": {
+  "emoji": "🎙️",
+  "sentence": "Our singer is a frog — he only performs after rain.",
+  "cn": "我们的歌手是只青蛙——只在雨后开演唱会。"
+ },
+ "sister": {
+  "emoji": "👧",
+  "sentence": "My sister hides my socks, then helps me look for them.",
+  "cn": "我妹妹藏起我的袜子，再陪我一起找。"
+ },
+ "sit": {
+  "emoji": "🪑",
+  "sentence": "I sit with my cat, and slowly we both fall asleep.",
+  "cn": "我和猫坐在一起，慢慢地我俩都睡着了。"
+ },
+ "skate": {
+  "emoji": "⛸️",
+  "sentence": "The penguin can skate backwards better than my teacher.",
+  "cn": "企鹅倒着滑冰，比老师还溜。"
+ },
+ "skateboard": {
+  "emoji": "🛹",
+  "sentence": "My skateboard rolled away and joined a gang of snails.",
+  "cn": "我的滑板自己跑了，加入蜗牛帮了。"
+ },
+ "skateboarding": {
+  "emoji": "🛹",
+  "sentence": "Tortoises love skateboarding — finally a sport where they're fast.",
+  "cn": "乌龟最爱滑板——总算有它们擅长的快运动了。"
+ },
+ "ski": {
+  "emoji": "🎿",
+  "sentence": "Granny can ski faster than the penguins can waddle.",
+  "cn": "奶奶滑雪的速度，企鹅摇摇摆摆都追不上。"
+ },
+ "skirt": {
+  "emoji": "👗",
+  "sentence": "My dog wears a skirt to tea parties with the cat.",
+  "cn": "我家狗穿着裙子去和猫喝下午茶。"
+ },
+ "sky": {
+  "emoji": "☁️",
+  "sentence": "The sky turned pink, as if it was blushing at sunset.",
+  "cn": "天空变成了粉色，像被夕阳夸得脸红。"
+ },
+ "skyscraper": {
+  "emoji": "🏙️",
+  "sentence": "The skyscraper is so tall, clouds rest on it like hats.",
+  "cn": "摩天大楼高得连云朵都把它当帽子架。"
+ },
+ "sledge": {
+  "emoji": "🛷",
+  "sentence": "Our sledge zoomed downhill and stopped inside a snowman.",
+  "cn": "我们的雪橇冲下山坡，一头扎进了雪人肚子里。"
+ },
+ "sleep": {
+  "emoji": "😴",
+  "sentence": "I sleep with one sock on, in case of midnight adventures.",
+  "cn": "我穿着一只袜子睡觉，随时准备午夜冒险。"
+ },
+ "slow": {
+  "emoji": "🐌",
+  "sentence": "The slow tortoise overtook me while I was tying my shoelace.",
+  "cn": "我系鞋带的工夫，慢吞吞的乌龟都超车了。"
+ },
+ "smell": {
+  "emoji": "👃",
+  "sentence": "My nose can smell dinner from three rooms away.",
+  "cn": "我的鼻子隔着三个房间就能闻到晚饭。"
+ },
+ "smile": {
+  "emoji": "😊",
+  "sentence": "Crocodiles smile at you — count their teeth first.",
+  "cn": "鳄鱼也对你微笑——不过先数数它的牙。"
+ },
+ "snack": {
+  "emoji": "🍪",
+  "sentence": "My secret snack stash is hidden inside a hollow dictionary.",
+  "cn": "我的零食宝藏藏在一本挖空的字典里。"
+ },
+ "snail": {
+  "emoji": "🐌",
+  "sentence": "The snail ordered fast food, then waited three days for chips.",
+  "cn": "蜗牛点了份快餐，等了三天才拿到薯条。"
+ },
+ "snake": {
+  "emoji": "🐍",
+  "sentence": "My pet snake loves hide and seek — he always wins.",
+  "cn": "我的宠物蛇最爱捉迷藏——它从来没输过。"
+ },
+ "snow": {
+  "emoji": "❄️",
+  "sentence": "The snow fell all night and turned our street into icing sugar.",
+  "cn": "下了一夜雪，整条街变成了糖霜。"
+ },
+ "snowboard": {
+  "emoji": "🏂",
+  "sentence": "Polar bears would win gold if they entered snowboarding.",
+  "cn": "北极熊要是参加单板滑雪，准拿金牌。"
+ },
+ "snowboarding": {
+  "emoji": "🏂",
+  "sentence": "My snowboarding style is simple: down fast, land in snow.",
+  "cn": "我的单板滑雪风格很简单：冲得快，摔进雪堆。"
+ },
+ "snowman": {
+  "emoji": "⛄",
+  "sentence": "Our snowman wears sunglasses so he doesn't melt in style.",
+  "cn": "我们的雪人戴着墨镜，融化也要融得有型。"
+ },
+ "soap": {
+  "emoji": "🧼",
+  "sentence": "The soap keeps slipping away, like it's playing hide and seek.",
+  "cn": "肥皂总是滑走，好像在玩捉迷藏。"
+ },
+ "soccer": {
+  "emoji": "⚽",
+  "sentence": "I play soccer with the dog — he always heads the ball.",
+  "cn": "我和狗狗踢足球——它总用头顶球。"
+ },
+ "sock": {
+  "emoji": "🧦",
+  "sentence": "My sock disappeared in the wash — its brother still waits.",
+  "cn": "我的袜子洗着洗着就不见了，另一只还在等它。"
+ },
+ "sofa": {
+  "emoji": "🛋️",
+  "sentence": "Our sofa ate my remote control, my coins, and one biscuit.",
+  "cn": "我们家沙发吞了遥控器、硬币，还有一块饼干。"
+ },
+ "soft": {
+  "emoji": "🧸",
+  "sentence": "My teddy is so soft that clouds ask him for advice.",
+  "cn": "我的泰迪熊软乎乎的，连云朵都来取经。"
+ },
+ "son": {
+  "emoji": "👦",
+  "sentence": "The king's son still can't find his other shoe.",
+  "cn": "国王的儿子到现在还找不到另一只鞋。"
+ },
+ "song": {
+  "emoji": "🎵",
+  "sentence": "My favourite song is just our kettle whistling in the morning.",
+  "cn": "我最爱的歌，是早晨水壶的哨音。"
+ },
+ "sore": {
+  "emoji": "🤕",
+  "sentence": "My sore throat was caused by singing too loudly in the bath.",
+  "cn": "嗓子疼，是因为在浴缸里唱歌太大声了。"
+ },
+ "sound": {
+  "emoji": "🔊",
+  "sentence": "The strangest sound in our house is Dad's sneeze at dawn.",
+  "cn": "我们家最奇怪的声音，是爸爸清晨的喷嚏。"
+ },
+ "soup": {
+  "emoji": "🍲",
+  "sentence": "Grandma's soup is so thick, the spoon stands up in it.",
+  "cn": "奶奶的汤浓得能立住勺子。"
+ },
+ "space": {
+  "emoji": "🌌",
+  "sentence": "Astronauts in space float while eating — crumbs fly everywhere!",
+  "cn": "宇航员在太空飘着吃东西——面包屑满天飞！"
+ },
+ "spaceship": {
+  "emoji": "🛸",
+  "sentence": "My spaceship is a cardboard box that only flies before dinner.",
+  "cn": "我的宇宙飞船是个纸箱，只在晚饭前起飞。"
+ },
+ "speak": {
+  "emoji": "🗣️",
+  "sentence": "I can speak to my cat, though he always disagrees.",
+  "cn": "我会和猫说话，虽然它总是不同意。"
+ },
+ "special": {
+  "emoji": "✨",
+  "sentence": "Today is a special day: my hamster learned to high-five.",
+  "cn": "今天是个特别的日子：我家仓鼠学会击掌了。"
+ },
+ "spell": {
+  "emoji": "🔤",
+  "sentence": "I can spell 'banana', but never know when to stop.",
+  "cn": "我会拼写“banana”，就是不知道该在哪儿停下来。"
+ },
+ "spend": {
+  "emoji": "💸",
+  "sentence": "I spend my pocket money on biscuits and regret nothing.",
+  "cn": "零花钱全买了饼干，我毫不后悔。"
+ },
+ "spider": {
+  "emoji": "🕷️",
+  "sentence": "The spider in my room pays rent by catching mosquitoes.",
+  "cn": "我房间里的蜘蛛靠抓蚊子交房租。"
+ },
+ "spoon": {
+  "emoji": "🥄",
+  "sentence": "My spoon told me a secret: the pudding is nearly gone.",
+  "cn": "勺子悄悄告诉我：布丁快被吃完了。"
+ },
+ "sport": {
+  "emoji": "🏅",
+  "sentence": "My favourite sport is blinking — I'm unbeaten since Tuesday.",
+  "cn": "我最擅长的运动是眨眼睛——从周二起保持全胜。"
+ },
+ "spotted": {
+  "emoji": "🐆",
+  "sentence": "Our spotted cow counts her own dots before bed every night.",
+  "cn": "我们带斑点的奶牛每晚睡前都要数自己的点点。"
+ },
+ "spring": {
+  "emoji": "🌸",
+  "sentence": "In spring, even the grumpy tree wears a flower hat.",
+  "cn": "春天一到，连脾气坏的树都戴上了花帽。"
+ },
+ "square": {
+  "emoji": "🔲",
+  "sentence": "The square sandwich refuses to be round, even on my birthday.",
+  "cn": "方形三明治拒绝变圆，过生日也不肯。"
+ },
+ "stadium": {
+  "emoji": "🏟️",
+  "sentence": "A million ants built a stadium under our garden bench.",
+  "cn": "一百万只蚂蚁在我们花园长凳下建了座体育场。"
+ },
+ "stage": {
+  "emoji": "🎭",
+  "sentence": "The dog wandered onto the stage and got the biggest applause.",
+  "cn": "小狗溜上舞台，赢得了最响亮的掌声。"
+ },
+ "stand": {
+  "emoji": "🧍",
+  "sentence": "I stand on one leg like a flamingo, then wobble everywhere.",
+  "cn": "我学火烈鸟单腿站立，结果摇摇晃晃差点摔倒。"
+ },
+ "star": {
+  "emoji": "⭐",
+  "sentence": "I wished on a star, and my cat got a crown.",
+  "cn": "我对着星星许愿，结果我家猫戴上了王冠。"
+ },
+ "start": {
+  "emoji": "▶️",
+  "sentence": "Races start with a bang, but ours started with a sneeze.",
+  "cn": "别的比赛鸣枪开始，我们的比赛以一个喷嚏开场。"
+ },
+ "station": {
+  "emoji": "🚉",
+  "sentence": "The mice at the station wait for the cheese express every night.",
+  "cn": "车站的老鼠每晚都等着奶酪特快列车。"
+ },
+ "step": {
+  "emoji": "👣",
+  "sentence": "I left muddy footprints — every step printed a little dinosaur.",
+  "cn": "我踩了一路泥脚印，每一步都是小恐龙。"
+ },
+ "stomach-ache": {
+  "emoji": "🤢",
+  "sentence": "I got a stomach-ache after eating eleven birthday cakes.",
+  "cn": "一口气吃了十一个生日蛋糕，我肚子疼了。"
+ },
+ "stone": {
+  "emoji": "🪨",
+  "sentence": "I skipped a stone across the pond, and a frog applauded.",
+  "cn": "我打了水漂，一只青蛙在旁边鼓掌。"
+ },
+ "stop": {
+  "emoji": "🛑",
+  "sentence": "Naughty kittens never stop moving, not even for naps.",
+  "cn": "调皮的小猫从来停不下来，连睡觉都不肯。"
+ },
+ "store": {
+  "emoji": "🏪",
+  "sentence": "The toy store window is the best free show in town.",
+  "cn": "玩具店的橱窗，是镇上最好看的免费演出。"
+ },
+ "storm": {
+  "emoji": "⛈️",
+  "sentence": "The storm blew so hard that Grandad's hair flew to Wales.",
+  "cn": "暴风雨太大，爷爷的头发都被吹到威尔士去了。"
+ },
+ "story": {
+  "emoji": "📚",
+  "sentence": "Every bedtime story Dad tells ends with the hero eating toast.",
+  "cn": "爸爸讲的睡前故事，结尾主角都在吃吐司。"
+ },
+ "straight on": {
+  "emoji": "➡️",
+  "sentence": "Go straight on, said the map, straight into the pond.",
+  "cn": "地图说“一直向前走”，结果一路走进了池塘。"
+ },
+ "strange": {
+  "emoji": "👽",
+  "sentence": "A strange noise came from the fridge — it was the broccoli.",
+  "cn": "冰箱里传来奇怪的声音——原来是西兰花。"
+ },
+ "strawberry": {
+  "emoji": "🍓",
+  "sentence": "The strawberry blushed redder when the cream whispered to it.",
+  "cn": "奶油凑过去说了句悄悄话，草莓羞得更红了。"
+ },
+ "street": {
+  "emoji": "🏘️",
+  "sentence": "Our street has a cat that thinks it's the mayor.",
+  "cn": "我们街上那只猫，自以为是镇长。"
+ },
+ "striped": {
+  "emoji": "🦓",
+  "sentence": "Zebras are so striped that the barcodes get jealous.",
+  "cn": "斑马条纹太多了，条形码都嫉妒了。"
+ },
+ "strong": {
+  "emoji": "💪",
+  "sentence": "Ants are strong — they lift crumbs bigger than their own heads.",
+  "cn": "蚂蚁力气大，能举起比自己脑袋还大的面包屑。"
+ },
+ "student": {
+  "emoji": "🎓",
+  "sentence": "The student owl passed every exam, but only at night.",
+  "cn": "猫头鹰学生门门都过，可惜只在夜里考试。"
+ },
+ "study": {
+  "emoji": "✏️",
+  "sentence": "I study best with a biscuit in each hand.",
+  "cn": "两手各拿一块饼干，我学习效率最高。"
+ },
+ "suitcase": {
+  "emoji": "🧳",
+  "sentence": "My suitcase ate my socks and refused to open.",
+  "cn": "我的行李箱把袜子吞了，还拒绝打开。"
+ },
+ "summer": {
+  "emoji": "🏖️",
+  "sentence": "In summer, even the ice cream starts sweating.",
+  "cn": "夏天里，连冰淇淋都热得冒汗。"
+ },
+ "sun": {
+  "emoji": "☀️",
+  "sentence": "The sun winks at me every single morning.",
+  "cn": "太阳每天早上都朝我眨眼睛。"
+ },
+ "sunglasses": {
+  "emoji": "🕶️",
+  "sentence": "Even my snowman wears sunglasses in the sunshine.",
+  "cn": "连我的雪人在大晴天里都戴上了太阳镜。"
+ },
+ "sunny": {
+  "emoji": "☀️",
+  "sentence": "It's so sunny today that my shadow wants sunscreen.",
+  "cn": "今天阳光太猛，我的影子都想涂防晒霜。"
+ },
+ "supermarket": {
+  "emoji": "🏪",
+  "sentence": "Dad got lost in the supermarket for three hours.",
+  "cn": "爸爸在超市里迷路了整整三个小时。"
+ },
+ "surprised": {
+  "emoji": "😲",
+  "sentence": "I was surprised to see a penguin doing homework.",
+  "cn": "看到企鹅在写作业，我惊呆了。"
+ },
+ "swan": {
+  "emoji": "🦢",
+  "sentence": "The swan wore a crown and sailed like a queen.",
+  "cn": "那只天鹅戴着皇冠，像女王一样游来游去。"
+ },
+ "sweet": {
+  "emoji": "🍬",
+  "sentence": "Grandma hides sweets in her handbag for emergencies.",
+  "cn": "奶奶在手提包里藏着糖果，以备不时之需。"
+ },
+ "swim": {
+  "emoji": "🏊",
+  "sentence": "I can swim faster than my bath duck.",
+  "cn": "我游得比我的浴缸小黄鸭还快。"
+ },
+ "swimming pool": {
+  "emoji": "🏊",
+  "sentence": "A frog held a swimming pool party last night.",
+  "cn": "昨晚一只青蛙在游泳池里开了派对。"
+ },
+ "swimsuit": {
+  "emoji": "🩱",
+  "sentence": "My dog wears a swimsuit but still hates swimming.",
+  "cn": "我的狗穿上泳衣，可它还是讨厌游泳。"
+ },
+ "table tennis": {
+  "emoji": "🏓",
+  "sentence": "We play table tennis with a potato as the ball.",
+  "cn": "我们用土豆当球打乒乓球。"
+ },
+ "take a photo/picture": {
+  "emoji": "📸",
+  "sentence": "Don't move! I want to take a photo of your funny face!",
+  "cn": "别动！我要给你那张滑稽的脸拍张照！"
+ },
+ "talk": {
+  "emoji": "🗣️",
+  "sentence": "My parrot talks all day but says nothing useful.",
+  "cn": "我的鹦鹉整天说个不停，可没一句有用的。"
+ },
+ "taxi": {
+  "emoji": "🚕",
+  "sentence": "A cat in a hurry flagged down our taxi.",
+  "cn": "一只赶时间的猫拦下了我们的出租车。"
+ },
+ "tea": {
+  "emoji": "🍵",
+  "sentence": "The giant drank a swimming pool of tea.",
+  "cn": "那个巨人喝了一游泳池的茶。"
+ },
+ "teach": {
+  "emoji": "👩‍🏫",
+  "sentence": "My big sister will teach the dog to dance.",
+  "cn": "我姐姐要教狗跳舞。"
+ },
+ "teacher": {
+  "emoji": "👩‍🏫",
+  "sentence": "Our teacher says homework grows on trees at night.",
+  "cn": "我们老师说作业是晚上在树上长出来的。"
+ },
+ "teddy": {
+  "emoji": "🧸",
+  "sentence": "My teddy eats imaginary biscuits every single night.",
+  "cn": "我的泰迪熊每晚都吃想象出来的饼干。"
+ },
+ "telephone": {
+  "emoji": "📞",
+  "sentence": "Grandad's telephone is so old it has a tail.",
+  "cn": "爷爷的电话老得还拖着一条“尾巴”。"
+ },
+ "television/TV": {
+  "emoji": "📺",
+  "sentence": "Our TV is broken, so the cat tells stories now.",
+  "cn": "电视机坏了，现在由猫来讲故事。"
+ },
+ "temperature": {
+  "emoji": "🌡️",
+  "sentence": "The temperature outside is cold enough to freeze my nose.",
+  "cn": "外面的温度低得能把我的鼻子冻住。"
+ },
+ "tennis": {
+  "emoji": "🎾",
+  "sentence": "The dog stole the tennis ball and joined the match.",
+  "cn": "狗叼走网球，自己加入了比赛。"
+ },
+ "tent": {
+  "emoji": "⛺",
+  "sentence": "Our tent blew away, so we slept in the treehouse.",
+  "cn": "帐篷被风吹跑了，我们只好睡在树屋里。"
+ },
+ "text": {
+  "emoji": "💬",
+  "sentence": "Grandma sent me a text with forty happy face emojis.",
+  "cn": "奶奶给我发短信，里面塞了四十个笑脸表情。"
+ },
+ "thank": {
+  "emoji": "🙏",
+  "sentence": "I must thank the dog for eating my vegetables.",
+  "cn": "我得谢谢狗狗帮我吃掉了蔬菜。"
+ },
+ "thank you": {
+  "emoji": "🙏",
+  "sentence": "Say thank you to the bus driver who sings songs.",
+  "cn": "谢谢那位一边开车一边唱歌的公交车司机。"
+ },
+ "thanks": {
+  "emoji": "🙏",
+  "sentence": "Thanks to the wind, my hat is now in France.",
+  "cn": "多亏了那阵风，我的帽子现在飞到了法国。"
+ },
+ "think": {
+  "emoji": "🤔",
+  "sentence": "I think my goldfish is planning something secret.",
+  "cn": "我觉得我的金鱼在偷偷计划什么。"
+ },
+ "tick": {
+  "emoji": "✅",
+  "sentence": "The teacher put a giant tick on my amazing story.",
+  "cn": "老师在我那篇超棒的故事上打了个大大的对勾。"
+ },
+ "ticket": {
+  "emoji": "🎫",
+  "sentence": "The baby goat ate our bus tickets by mistake.",
+  "cn": "小山羊不小心把我们的车票吃掉了。"
+ },
+ "tiger": {
+  "emoji": "🐯",
+  "sentence": "The tiger brushed his stripes every morning before breakfast.",
+  "cn": "那只老虎每天早餐前都要刷自己的条纹。"
+ },
+ "tired": {
+  "emoji": "😴",
+  "sentence": "The snail was too tired to finish the race.",
+  "cn": "蜗牛累得爬不完这场比赛了。"
+ },
+ "toe": {
+  "emoji": "🦶",
+  "sentence": "My little toe bumped the table and yelled, ouch!",
+  "cn": "我的小脚趾撞上桌子，疼得大叫“哎哟！”"
+ },
+ "tomato": {
+  "emoji": "🍅",
+  "sentence": "A tomato rolled off the table and squashed itself.",
+  "cn": "一个西红柿从桌上滚下来，把自己压扁了。"
+ },
+ "tooth": {
+  "emoji": "🦷",
+  "sentence": "My wobbly tooth finally fell out into my soup.",
+  "cn": "我那颗晃动的牙齿终于掉进了汤里。"
+ },
+ "toothbrush": {
+  "emoji": "🪥",
+  "sentence": "My toothbrush sings loudly while I clean my teeth.",
+  "cn": "我刷牙的时候，牙刷会大声唱歌。"
+ },
+ "torch": {
+  "emoji": "🔦",
+  "sentence": "We found a frog wearing pyjamas with the torch.",
+  "cn": "我们打着手电筒，发现了一只穿睡衣的青蛙。"
+ },
+ "tortoise": {
+  "emoji": "🐢",
+  "sentence": "The tortoise finished the race before I woke up.",
+  "cn": "乌龟在我睡醒之前就跑完了比赛。"
+ },
+ "town": {
+  "emoji": "🏘️",
+  "sentence": "Our whole town came to watch the duck race.",
+  "cn": "全镇的人都来看鸭子赛跑。"
+ },
+ "tractor": {
+  "emoji": "🚜",
+  "sentence": "The tractor ploughed a giant smiley face in the field.",
+  "cn": "拖拉机在田里犁出一个大大的笑脸。"
+ },
+ "train": {
+  "emoji": "🚂",
+  "sentence": "Our train was late because a sheep was queueing.",
+  "cn": "我们的火车晚点了，因为一只绵羊在排队。"
+ },
+ "trainers": {
+  "emoji": "👟",
+  "sentence": "My new trainers can run faster than I can.",
+  "cn": "我的新运动鞋跑得比我还快。"
+ },
+ "treasure": {
+  "emoji": "💰",
+  "sentence": "The pirates buried their treasure under the sandcastle.",
+  "cn": "海盗们把宝藏埋在了沙堡下面。"
+ },
+ "tree": {
+  "emoji": "🌳",
+  "sentence": "A squirrel lives in our tree and steals my crisps.",
+  "cn": "一只松鼠住在我们家的树上，还偷我的薯片。"
+ },
+ "trousers": {
+  "emoji": "👖",
+  "sentence": "Dad's trousers are so long they trip him up.",
+  "cn": "爸爸的裤子太长了，把他自己都绊倒了。"
+ },
+ "truck": {
+  "emoji": "🚚",
+  "sentence": "The truck carried forty thousand rubber ducks today.",
+  "cn": "那辆卡车今天运了四万只橡皮鸭。"
+ },
+ "tune": {
+  "emoji": "🎵",
+  "sentence": "I made up a silly tune about my dinner.",
+  "cn": "我编了一首关于晚饭的傻乎乎的曲子。"
+ },
+ "tyre": {
+  "emoji": "🛞",
+  "sentence": "Our bus tyre hiccuped and the whole bus giggled.",
+  "cn": "公交车的轮胎打了个嗝，全车人都笑了。"
+ },
+ "umbrella": {
+  "emoji": "☂️",
+  "sentence": "My umbrella turned inside out and flew to the moon.",
+  "cn": "我的雨伞翻了个面，飞到月亮上去了。"
+ },
+ "unhappy": {
+  "emoji": "😢",
+  "sentence": "The unhappy broccoli refused to join the salad party.",
+  "cn": "不高兴的西兰花拒绝参加沙拉派对。"
+ },
+ "university": {
+  "emoji": "🎓",
+  "sentence": "My goldfish is clever enough for university, I think.",
+  "cn": "我觉得我的金鱼聪明得上大学都没问题。"
+ },
+ "vegetable": {
+  "emoji": "🥦",
+  "sentence": "The runner bean won a medal for fastest vegetable.",
+  "cn": "那根豆角赢得了“跑得最快的蔬菜”奖章。"
+ },
+ "video": {
+  "emoji": "🎥",
+  "sentence": "I made a funny video of Dad dancing badly.",
+  "cn": "我拍了个搞笑视频，里面爸爸舞跳得特别糟。"
+ },
+ "violin": {
+  "emoji": "🎻",
+  "sentence": "My cat howls along whenever I play the violin.",
+  "cn": "每次我拉小提琴，我的猫都会跟着嚎。"
+ },
+ "volleyball": {
+  "emoji": "🏐",
+  "sentence": "We played volleyball with a balloon at Grandma's birthday.",
+  "cn": "我们在奶奶生日会上用气球打排球。"
+ },
+ "wait": {
+  "emoji": "⏳",
+  "sentence": "Please wait here — the dinosaurs will be back soon.",
+  "cn": "请在这里等一下——恐龙们很快就回来。"
+ },
+ "wake": {
+  "emoji": "⏰",
+  "sentence": "My alarm clock wakes the whole street at six.",
+  "cn": "我的闹钟每天六点把整条街都吵醒。"
+ },
+ "walk": {
+  "emoji": "🚶",
+  "sentence": "I walk to school with a giant, very slowly.",
+  "cn": "我和一个巨人一起慢慢走路上学。"
+ },
+ "wall": {
+  "emoji": "🧱",
+  "sentence": "Someone drew a smiling dragon on our garden wall.",
+  "cn": "有人在我们的院墙上画了一条会笑的龙。"
+ },
+ "wash": {
+  "emoji": "🧼",
+  "sentence": "I have to wash the dog — he rolled in jam.",
+  "cn": "我得给狗洗个澡——它在果酱里打了个滚。"
+ },
+ "watch": {
+  "emoji": "⌚",
+  "sentence": "My watch beeps whenever the cat walks past.",
+  "cn": "每当猫走过，我的手表就会滴滴响。"
+ },
+ "water": {
+  "emoji": "💧",
+  "sentence": "The camel drank the whole swimming pool of water.",
+  "cn": "那头骆驼把一游泳池的水都喝光了。"
+ },
+ "watermelon": {
+  "emoji": "🍉",
+  "sentence": "We grew a watermelon bigger than our kitchen table.",
+  "cn": "我们种的西瓜比厨房的桌子还大。"
+ },
+ "wave": {
+  "emoji": "👋",
+  "sentence": "Wave goodbye to the penguins before the boat leaves.",
+  "cn": "船开之前，跟企鹅们挥挥手说再见吧。"
+ },
+ "weather": {
+  "emoji": "⛅",
+  "sentence": "The weather changes so fast my umbrella gets dizzy.",
+  "cn": "天气变得太快，我的雨伞都被转晕了。"
+ },
+ "website": {
+  "emoji": "🌐",
+  "sentence": "Our hamster has his very own website now.",
+  "cn": "我们家仓鼠现在有自己的网站了。"
+ },
+ "well done": {
+  "emoji": "👍",
+  "sentence": "Well done! The tortoise crossed the finish line first!",
+  "cn": "干得好！乌龟第一个冲过了终点线！"
+ },
+ "wet": {
+  "emoji": "💦",
+  "sentence": "The dog shook, and now everyone is soaking wet.",
+  "cn": "狗一抖毛，所有人都淋得湿透了。"
+ },
+ "whale": {
+  "emoji": "🐋",
+  "sentence": "A whale sang us a song on the boat trip.",
+  "cn": "在坐船出游时，一头鲸鱼给我们唱了首歌。"
+ },
+ "white": {
+  "emoji": "⚪",
+  "sentence": "The polar bear painted his house completely white again.",
+  "cn": "北极熊把房子刷得雪白雪白的。"
+ },
+ "wifi": {
+  "emoji": "📶",
+  "sentence": "The wifi is so slow the snail complained about it.",
+  "cn": "无线网络慢得连蜗牛都忍不住抱怨。"
+ },
+ "win": {
+  "emoji": "🏆",
+  "sentence": "Did our team win? The trophy is already dancing!",
+  "cn": "我们队赢了吗？奖杯都已经跳起舞来了！"
+ },
+ "wind": {
+  "emoji": "🌬️",
+  "sentence": "The wind blew my sandwich right off the cliff.",
+  "cn": "风把我的三明治直接吹下了悬崖。"
+ },
+ "window": {
+  "emoji": "🪟",
+  "sentence": "A pigeon at the window is judging my dancing.",
+  "cn": "窗外的鸽子正在对我的舞姿评头论足。"
+ },
+ "windy": {
+  "emoji": "💨",
+  "sentence": "It's so windy that the cows' tails are pointing sideways.",
+  "cn": "风大得连牛尾巴都被吹得横过来了。"
+ },
+ "wing": {
+  "emoji": "🪶",
+  "sentence": "The little bird fixed its wing with a plaster.",
+  "cn": "小鸟用创可贴把翅膀修好了。"
+ },
+ "winner": {
+  "emoji": "🥇",
+  "sentence": "The slowest snail was the winner because everyone else fell asleep.",
+  "cn": "最慢的蜗牛成了冠军，因为其他选手都睡着了。"
+ },
+ "winter": {
+  "emoji": "❄️",
+  "sentence": "In winter, even the penguins ask for extra socks.",
+  "cn": "冬天里，连企鹅都要求多穿双袜子。"
+ },
+ "wish": {
+  "emoji": "🌠",
+  "sentence": "Close your eyes and wish — the shooting star is listening.",
+  "cn": "快闭上眼睛许愿——流星正在听呢。"
+ },
+ "woman": {
+  "emoji": "👩",
+  "sentence": "The woman next door taught her parrot to sing opera.",
+  "cn": "隔壁的女士教会了她的鹦鹉唱歌剧。"
+ },
+ "wood": {
+  "emoji": "🪵",
+  "sentence": "The wood near our house is full of giggling owls.",
+  "cn": "我们家附近的小树林里满是咯咯笑的猫头鹰。"
+ },
+ "wool": {
+  "emoji": "🐑",
+  "sentence": "The sheep donated its wool for Grandad's silly jumper.",
+  "cn": "那只羊捐出自己的羊毛，给爷爷织了件傻乎乎的毛衣。"
+ },
+ "work": {
+  "emoji": "💼",
+  "sentence": "Dad says his work is patrolling the biscuit tin.",
+  "cn": "爸爸说他的工作是看守饼干罐。"
+ },
+ "world": {
+  "emoji": "🌍",
+  "sentence": "Penguins waddle around the world in tiny little boots.",
+  "cn": "企鹅们穿着小靴子满世界摇摇摆摆地走。"
+ },
+ "worried": {
+  "emoji": "😟",
+  "sentence": "I'm worried my sandwich has run away from home.",
+  "cn": "我担心我的三明治离家出走了。"
+ },
+ "write": {
+  "emoji": "✍️",
+  "sentence": "I will write a letter to the moon tonight.",
+  "cn": "今晚我要给月亮写一封信。"
+ },
+ "wrong": {
+  "emoji": "❌",
+  "sentence": "The parrot got the answer wrong on purpose again.",
+  "cn": "那只鹦鹉又故意答错了。"
+ },
+ "x-ray": {
+  "emoji": "🩻",
+  "sentence": "The doctor's x-ray showed a marble in my brother's nose!",
+  "cn": "医生的X光片显示我弟弟鼻子里有个弹珠！"
+ },
+ "yellow": {
+  "emoji": "🟡",
+  "sentence": "The sun wears bright yellow pants in the morning.",
+  "cn": "早晨的太阳穿着亮黄色的裤子。"
+ },
+ "zebra": {
+  "emoji": "🦓",
+  "sentence": "The zebra couldn't decide whether to wear stripes or spots.",
+  "cn": "那只斑马纠结该穿条纹还是斑点。"
+ },
+ "zero": {
+  "emoji": "0️⃣",
+  "sentence": "The penguin's sunbathing skills are rated absolute zero.",
+  "cn": "企鹅的日光浴水平被评了个绝对零分。"
+ }
+}

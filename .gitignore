@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+._*
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local virtual environments
+.venv/
+venv/
+
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+
+# Python packaging output
+build/
+dist/
+*.egg-info/
+
+# Editor-specific settings
+.idea/
+.vscode/
+
+# Temporary rendering files
+*.tmp.html
